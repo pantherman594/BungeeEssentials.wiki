@@ -16,7 +16,8 @@ When you first install BungeeEssentials the command will be enabled, though if y
 |---|-------|
 |`format.admin`|`&c{{ SERVER }} - {{ SENDER }} » &7{{ MESSAGE }}`|
 
-When adjusting the format you may use the following variables as well as the [[Global Variables]]:
+
+When adjusting the message format you may include any variable from [[Global Variables]] as well as those listed below.
 
 |Variable|Replacement|
 |---------|-----------|
