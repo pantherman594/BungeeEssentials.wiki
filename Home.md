@@ -7,6 +7,6 @@ tl;dr BungeeEssentials is a (BungeeCord based) remake of this plugin that I hope
 
 ### Support
 
-If you like the project and it's helped you out then [please consider donating][donate] to show your appreciation, regardless of whether you donate or not, your experience with BungeeEssentials will always be of the highest quality.
+If you like the project and it's helped you out then [please consider donating][donate] to show your appreciation, though regardless of whether you donate or not, your experience with BungeeEssentials will always be of the highest quality.
 
 [donate]: https://www.paypal.com/cgi-bin/webscr?hosted_button_id=2GM2W8Z9VHN94&item_name=BungeeEssentials+%28from+github.com%29&cmd=_s-xclick
