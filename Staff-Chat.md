@@ -16,6 +16,8 @@ When you first install BungeeEssentials the command will be enabled, though if y
 |---|-------|
 |`format.admin`|`&c{{ SERVER }} - {{ SENDER }} » &7{{ MESSAGE }}`|
 
+When adjusting the format you may use the following variables as well as the [[Global Variables]]:
+
 |Variables|Replacement|
 |---------|-----------|
 |`{{ SERVER }}`|The name of the [`ServerInfo`](http://ci.md-5.net/job/BungeeCord/ws/api/target/apidocs/net/md_5/bungee/api/config/ServerInfo.html) where the message originated|
