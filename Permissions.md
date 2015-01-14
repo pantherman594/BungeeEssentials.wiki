@@ -1,0 +1,1 @@
+This page will soon contain every permission in the plugin and links to where they are used.
