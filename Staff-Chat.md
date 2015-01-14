@@ -18,6 +18,6 @@ When you first install BungeeEssentials the command will be enabled, though if y
 
 |Variables|Replacement|
 |---------|-----------|
-|`{{ SERVER }}`|The name of the server where the message originated|
+|`{{ SERVER }}`|The name of the [`ServerInfo`](http://ci.md-5.net/job/BungeeCord/ws/api/target/apidocs/net/md_5/bungee/api/config/ServerInfo.html) where the message originated|
 |`{{ SENDER }}`|The name of the [`CommandSender`](http://ci.md-5.net/job/BungeeCord/ws/api/target/apidocs/net/md_5/bungee/api/CommandSender.html) that the message originates from|
 |`{{ MESSAGE }}`|The message that was sent|
