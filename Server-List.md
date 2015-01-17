@@ -1,9 +1,11 @@
 It's always nice being able to see what servers are online and how many players are on them. It is the first BungeeEssentials command to introduce flags and the second command to introduce multiple permission nodes.
 
 ### Command
-`glist` is the base command that gets registered, it is associated with the permission nodes `gssentials.list` and `gssentials.list.all` and has 2 aliases.
+`glist` is the base command that gets registered, it is associated with the permission nodes `gssentials.list`, `gssentials.list.offline` and `gssentials.list.restricted` and has 2 aliases.
 
-Granting a player `gssentials.list.all` allows players to use the `-a` flag which will display **all** servers, regardless of whether they are restricted or offline. As long as Bungee is aware of them then so is the player.
+Granting a player `gssentials.list.offline` will allow a user to list all servers registered in the BungeeCord instance, regardless of whether they are online or offline.
+
+Granting a player `gssentials.list.restricted` will allow a user to list all servers regardless of whether they have been granted access to it or not.
 
 ### Aliases
 - `servers`
