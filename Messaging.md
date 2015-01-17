@@ -1,5 +1,7 @@
 A lot of servers I've seen long for a messaging system that allows their players to communicate from completely different servers, the command even comes with tab completion so you don't have to remember `person235432<more numbers>` username.
 
+If you decide to use the messaging commands bundled in BungeeEssentials then please take a look at [this](https://github.com/Albioncode/BungeeEssentials/wiki/Social-Spy) page.
+
 ### Command
 `msg` is the base command that gets registered, it is associated with the permission node `gssentials.message` and has 5 aliases.
 
