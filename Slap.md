@@ -13,4 +13,4 @@ When you first install BungeeEssentials the command will be enabled, though if y
 |---|-------|
 |`errors.slap`|`&cYou are unworthy of slapping people.`|
 
-You may use any of the global variables in the message above, however there are no specific variables associated with this command.
+When adjusting the message format you may include any [global variables](https://github.com/Albioncode/BungeeEssentials/wiki/Global-Variables), however there are no command specific variables.
