@@ -6,14 +6,15 @@ This command was designed to make notifying every player on the server a walk in
 Granting a player `gssentials.admin.spy.exempt` means that their messages will no longer be broadcasted by socialspy.
 
 ### Aliases
-- `galert`
+- `socialspy`
+- `gspy`
 
 ### Configuration
-When you first install BungeeEssentials the command will be enabled, though if you wish you can disable it by removing `alert` from the `enable` section of the config file.
+When you first install BungeeEssentials the command will be enabled, though if you wish you can disable it by removing `spy` from the `enable` section of the config file.
 
 |Key|Default|
 |---|-------|
-|`format.alert`|`&8[&a+&8] &7{{ MESSAGE }}`|
+|`spy.message`|`&7[{{ SENDER }} » {{ RECIPIENT }}] &7{{ MESSAGE }}`|
 
 When adjusting the message format you may include any [global variables](https://github.com/Albioncode/BungeeEssentials/wiki/Global-Variables) as well as those listed below.
 
@@ -21,4 +22,5 @@ When adjusting the message format you may include any [global variables](https:/
 |---------|-----------|
 |`{{ SERVER }}`|The name of the [`ServerInfo`](http://ci.md-5.net/job/BungeeCord/ws/api/target/apidocs/net/md_5/bungee/api/config/ServerInfo.html) where the message originated|
 |`{{ SENDER }}`|The name of the [`CommandSender`](http://ci.md-5.net/job/BungeeCord/ws/api/target/apidocs/net/md_5/bungee/api/CommandSender.html) that the message originates from|
+|`{{ RECIPIENT }}`|The name of the [`ProxiedPlayer`](http://ci.md-5.net/job/BungeeCord/ws/api/target/apidocs/net/md_5/bungee/api/connection/ProxiedPlayer.html) that will receive the message|
 |`{{ MESSAGE }}`|The message that was sent|
