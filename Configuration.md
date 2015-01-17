@@ -7,6 +7,10 @@ keyOne:
 
 If I am trying to talk about `keyTwo` which is "inside" (_for lack of a better word_) of `keyOne` then I will write it as `keyOne.keyTwo` which is also how configuration values are accessed using code.
 
+### Global Variables
+
+Global configuration variables can be found [here][https://github.com/Albioncode/BungeeEssentials/wiki/Global-Variables], it does not matter where you place them as they should always be formatted appropriately.
+
 ### Default configuration
 
 The most up to date configuration file can always be found [here][updated-config].
