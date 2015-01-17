@@ -3,8 +3,11 @@ A lot of servers I've seen long for a messaging system that allows their players
 ### Command
 `msg` is the base command that gets registered, it is associated with the permission node `gssentials.message` and has 5 aliases.
 
+The command `reply` is also registered with the single alias `r`, the command is associated with the same permission node as the messaging command.
+
 ### Aliases
 - `message`
+- `pm`
 - `t`
 - `tell`
 - `w`
