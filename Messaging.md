@@ -1,0 +1,27 @@
+A lot of servers I've seen long for a messaging system that allows their players to communicate from completely different servers, the command even comes with tab completion so you don't have to remember `person235432<more numbers>` username.
+
+### Command
+`msg` is the base command that gets registered, it is associated with the permission node `gssentials.message` and has 5 aliases.
+
+### Aliases
+- `message`
+- `t`
+- `tell`
+- `w`
+- `whisper`
+
+### Configuration
+When you first install BungeeEssentials the command will be enabled, though if you wish you can disable it by removing `message` from the `enable` section of the config file.
+
+|Key|Default|
+|---|-------|
+|`format.message`|`&a({{ SERVER }}) &7[{{ SENDER }} » {{ RECIPIENT }}] &f{{ MESSAGE }}`|
+
+When adjusting the message format you may include any [global variables](https://github.com/Albioncode/BungeeEssentials/wiki/Global-Variables) as well as those listed below.
+
+|Variable|Replacement|
+|---------|-----------|
+|`{{ SERVER }}`|The name of the [`ServerInfo`](http://ci.md-5.net/job/BungeeCord/ws/api/target/apidocs/net/md_5/bungee/api/config/ServerInfo.html) where the message originated|
+|`{{ SENDER }}`|The name of the [`CommandSender`](http://ci.md-5.net/job/BungeeCord/ws/api/target/apidocs/net/md_5/bungee/api/CommandSender.html) that the message originates from|
+|`{{ RECIPIENT }}`|The name of the player receiving the message|
+|`{{ MESSAGE }}`|The message that was sent|
