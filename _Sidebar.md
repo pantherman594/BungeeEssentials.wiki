@@ -1,4 +1,5 @@
 * [[Home]]
+* [[Configuration]]
 * [[Commands]]
 * [[Permissions]]
 * [[Global Variables]]
