@@ -1,0 +1,39 @@
+This page is _probably_ temporary but serves as a changelog for anyone who is interested in it.
+
+#### 1.0.5
+- Introduction of the `/hide` command
+- Improved [[social spy]] with user exemption
+- Improved [[server list] command
+    - Allow users to see offline servers via permissions
+    - Allow users to see restricted servers via permissions
+- Removal of `-a` flag from [[server list]] command
+- Annoyingly big configuration changes
+
+#### 1.0.4
+- Completely rewrite permission system to be class and static field based
+- Introduction of socialspy command
+- "Better" reply system (actually works :stuck_out_tongue_closed_eyes:)
+- Warn users on load if the plugin cannot read part of the configuration file
+
+#### 1.0.3
+- Adding `gssentials.find` to permission list
+- Introduction of `/staff` command to allow cross-server staff discussion
+- Add the `-a` flag to the [[server list]] command
+
+#### 1.0.2
+- Fix Bukkit listener plugin for `/dispatch <command>`
+- Fix Bungee plugin dispatch method
+- Permission node changes
+
+#### 1.0.1
+- Implementation of dispatch command
+- Toggleable commands
+- Use the permission system provided by BungeeCord rather than manually testing for permissions
+- Chat utility class
+
+#### 1.0.0
+- Initial release
+- Introduction of cross server messaging system
+- Introduction of alert command
+- Introduction of slap command
+- Enum based command system
