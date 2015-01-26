@@ -18,6 +18,7 @@ All permissions used in BungeeEssentials can be found in [this file](https://git
 |Permission Node|Internal Name|Usages|
 |---------------|-------------|------|
 |`gssentials.find`|`Permissions.General.FIND`|[[Find]]|
+|`gssentials.join`|`Permissions.General.JOIN`|[[Join]]|
 |`gssentials.list`|`Permissions.General.LIST`|[[Server List]]|
 |`gssentials.list.offline`|`Permissions.General.LIST_OFFLINE`|[[Server List]]|
 |`gssentials.list.restricted`|`Permissions.General.LIST_RESTRICTED`|[[Server List]]|
