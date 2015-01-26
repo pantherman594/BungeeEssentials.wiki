@@ -12,6 +12,7 @@ BungeeEssentials comes packed with some great commands, the best ones being the 
 - [[Server List]]
 - [[Messaging]]
 - [[Find]]
+- [[Join]]
 
 #### Entertainment
 - [[Slap]]
