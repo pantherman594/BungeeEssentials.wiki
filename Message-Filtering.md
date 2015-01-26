@@ -9,6 +9,8 @@ You can bypass the filter by granting yourself the appropriate permission from t
 
 As of version 1.0.6, BungeeEssentials implements a basic regex matching system where you can setup "rules" (inspired by the likes of ChatControl and PwnFilter) to determine if a message should be blocked or not.
 
+You can also bypass this filter by granting the appropriate permission from the [[permissions]] page.
+
 By default BungeeEssentials includes several expressions, though these are mainly for demonstration purposes and I can't promise that they are amazingly reliable (I'm not an expression god, sorry!)
 
 ```yaml
