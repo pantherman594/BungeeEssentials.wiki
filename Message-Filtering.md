@@ -45,5 +45,14 @@ There are 3 handlers available as of version 1.0.6, they are listed below:
 
 Replacement offers you the ability to replace the matched text with text of your choice, you can see an example of this above.
 
-##### Warnings
 The `ADVERTISEMENT` handler will warn a player with whatever you have specified in the configuration file and the `CURSING` handler will also warn the player with whatever you have specified in the configuration file.
+
+## Warnings
+By default the configuration file comes loaded with three warnings as displayed below, these can be adjusted as you wish and [[global variables]] may be used should you wish to use them.
+
+```yaml
+warnings:
+    similarity: '&cPlease do not spam other players!'
+    swearing: '&cPlease do not swear at other players!'
+    advertising: '&cPlease do not advertise other servers!'
+```
