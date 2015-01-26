@@ -5,11 +5,19 @@ As of version 1.0.6, BungeeEssentials implements a very basic antispam feature w
 Unfortunately this makes mass messaging a pain, though it is a trade off for having the functionality there.
 You can bypass the filter by granting yourself the appropriate permission from the [[permissions]] page.
 
+You can disable this feature by removing `spam` from your `enable` list.
+Find out more on the [[modules]] page.
+
 ## Regular Expressions
 
 As of version 1.0.6, BungeeEssentials implements a basic regex matching system where you can setup "rules" (inspired by the likes of ChatControl and PwnFilter) to determine if a message should be blocked or not.
 
 You can also bypass this filter by granting the appropriate permission from the [[permissions]] page.
+
+You can disable this feature by removing `rules` from your `enable` list.
+Find out more on the [[modules]] page.
+
+---
 
 By default BungeeEssentials includes several expressions, though these are mainly for demonstration purposes and I can't promise that they are amazingly reliable (I'm not an expression god, sorry!)
 
