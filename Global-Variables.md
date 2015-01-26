@@ -11,3 +11,6 @@ For example, `{{ VARIABLE }}` is a valid variable whereas `{{VARIABLE}}` will no
 |Variable|Replacement|
 |--------|-----------|
 |`{{ TIME }}`|The current time in `Hh:mm:ss` format|
+|`{{ RAQUO }}`|»|
+
+_Any special character macros are designed for users who have encoding problems, otherwise the original character should be used._
