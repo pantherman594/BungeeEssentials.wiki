@@ -5,6 +5,7 @@ All permissions used in BungeeEssentials can be found in [this file](https://git
 |Permission Node|Internal Name|Usages|
 |---------------|-------------|------|
 |`gssentials.admin.alert`|`Permissions.Admin.ALERT`|[[Alert]]|
+|`gssentials.admin.bypass-filter`|`Permissions.Admin.BYPASS_FILTER`|[[Message Filtering]]|
 |`gssentials.admin.chat`|`Permissions.Admin.CHAT`|[[Staff Chat]]|
 |`gssentials.admin.hide`|`Permissions.Admin.HIDE`|[[Hide]]|
 |`gssentials.admin.send`|`Permissions.Admin.SEND`|[[Send]]|
