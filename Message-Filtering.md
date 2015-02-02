@@ -56,3 +56,6 @@ warnings:
     swearing: '&cPlease do not swear at other players!'
     advertising: '&cPlease do not advertise other servers!'
 ```
+
+## Logging
+A chat logging feature to the plugin, which will log which rules a player breaks to `plugins/BungeeEssentials/chat/chat.log`
