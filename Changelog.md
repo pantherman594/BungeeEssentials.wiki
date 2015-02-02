@@ -1,7 +1,15 @@
 This page is _probably_ temporary but serves as a changelog for anyone who is interested in it.
 
+#### 1.0.7
+
+#### 1.0.6
+- Implemented a few bug fixes over previous version
+
 #### 1.0.5
-- Introduction of the `/hide` command
+- Some new commands were introduced
+    - [[Reload]]
+    - [[Join]]
+    - [[Hide]]
 - Improved [[social spy]] with user exemption
 - Improved [[server list]] command
     - Allow users to see offline servers via permissions
