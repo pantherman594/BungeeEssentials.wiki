@@ -1,6 +1,15 @@
 This page is _probably_ temporary but serves as a changelog for anyone who is interested in it.
 
+#### 1.0.8a
+- Added an option for rule logging
+- Rules will not affect chat unless `spam-chat` and/or `rules-chat` are found in the `enable` list
+
+
+#### 1.0.8
+- Introduced a simple bot prevention system
+- `rules` and `spam` in the `enabled` section of the config now affect chat as well
 #### 1.0.7
+- Fixed up antispam
 
 #### 1.0.6
 - Implemented a few bug fixes over previous version
