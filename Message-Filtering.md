@@ -10,7 +10,7 @@ Find out more on the [[modules]] page.
 
 ## Regular Expressions
 
-As of version 1.0.6, BungeeEssentials implements a basic regex matching system where you can setup "rules" (inspired by the likes of ChatControl and PwnFilter) to determine if a message should be blocked or not.
+As of version 1.0.8a, BungeeEssentials implements a basic regex matching system where you can setup "rules" (inspired by the likes of ChatControl and PwnFilter) to determine if a message should be blocked or not.
 
 You can also bypass this filter by granting the appropriate permission from the [[permissions]] page.
 
@@ -58,4 +58,4 @@ warnings:
 ```
 
 ## Logging
-A chat logging feature to the plugin, which will log which rules a player breaks to `plugins/BungeeEssentials/chat/chat.log`
+As of version 1.0.8a, BungeeEssentials implements a chat logging feature, which will log which rules a player breaks to `plugins/BungeeEssentials/chat/chat.log`
