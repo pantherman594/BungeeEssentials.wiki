@@ -12,6 +12,7 @@ All permissions used in BungeeEssentials can be found in [this file](https://git
 |`gssentials.admin.send.all`|`Permissions.Admin.SEND_ALL`|[[Send]]|
 |`gssentials.admin.spy`|`Permissions.Admin.SPY`|[[Social Spy]]|
 |`gssentials.admin.spy.exempt`|`Permissions.Admin.SPY_EXEMPT`|[[Social Spy]]|
+|`gssentials.admin.reload`|`Permissions.Admin.RELOAD`|[[Reload]]
 
 ## General
 
