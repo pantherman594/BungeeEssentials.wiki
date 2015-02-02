@@ -8,6 +8,7 @@ This page isn't really necessary though it documents all possible "modules" that
 - [join](https://github.com/Albioncode/BungeeESsentials/wiki/Join)
 - [list](https://github.com/Albioncode/BungeeEssentials/wiki/Server-List)
 - [message](https://github.com/Albioncode/BungeeEssentials/wiki/Messaging)
+- [multilog](https://github.com/Albioncode/BungeeEssentials/wiki/Message-Filtering)
 - [rules](https://github.com/Albioncode/BungeeEssentials/wiki/Message-Filtering)
 - [send](https://github.com/Albioncode/BungeeEssentials/wiki/Send)
 - [sendall](https://github.com/Albioncode/BungeeEssentials/wiki/Send)
