@@ -5,9 +5,7 @@ Currently BungeeEssentials will broadcast the message to everyone online with th
 `staff` is the base command that gets registered, it is associated with the permission node `gssentials.admin.chat` and has 3 aliases.
 
 ### Aliases
-- `a`
 - `admin`
-- `adminchat`
 
 ### Configuration
 When you first install BungeeEssentials the command will be enabled, though if you wish you can disable it by removing `admin` from the `enable` section of the config file.
