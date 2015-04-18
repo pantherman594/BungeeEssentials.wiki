@@ -24,7 +24,7 @@ This page is _probably_ temporary but serves as a changelog for anyone who is in
     - [[Join]]
     - [[Hide]]  
 \* Improved [[social spy]] with user exemption  
-\* Improved [[server list]] command
+\* Improved [[server list]] command  
     - Allow users to see offline servers via permissions
     - Allow users to see restricted servers via permissions  
 \- Removal of `-a` flag from [[server list]] command  
