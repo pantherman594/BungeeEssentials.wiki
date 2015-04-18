@@ -20,13 +20,15 @@ This page is _probably_ temporary but serves as a changelog for anyone who is in
 
 #### 1.0.5
 \+ Some new commands were introduced
-    - [[Reload]]
-    - [[Join]]
-    - [[Hide]]  
+- [[Reload]]
+- [[Join]]
+- [[Hide]]
+
 \* Improved [[social spy]] with user exemption  
-\* Improved [[server list]] command  
-    - Allow users to see offline servers via permissions
-    - Allow users to see restricted servers via permissions  
+\* Improved [[server list]] command
+- Allow users to see offline servers via permissions
+- Allow users to see restricted servers via permissions
+
 \- Removal of `-a` flag from [[server list]] command  
 \* Annoyingly big configuration changes
 
