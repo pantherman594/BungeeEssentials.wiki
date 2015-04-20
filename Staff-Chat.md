@@ -6,6 +6,8 @@ Currently BungeeEssentials will broadcast the message to everyone online with th
 
 ### Aliases
 - `admin`
+- `a`
+- `sc`
 
 ### Configuration
 When you first install BungeeEssentials the command will be enabled, though if you wish you can disable it by removing `admin` from the `enable` section of the config file.
