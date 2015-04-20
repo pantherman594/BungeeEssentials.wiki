@@ -24,4 +24,5 @@ All permissions used in BungeeEssentials can be found in [this file](https://git
 |`gssentials.list.offline`|`Permissions.General.LIST_OFFLINE`|[[Server List]]|
 |`gssentials.list.restricted`|`Permissions.General.LIST_RESTRICTED`|[[Server List]]|
 |`gssentials.message`|`Permissions.General.MESSAGE`|[[Messaging]]|
+|`gssentials.message.color`|`Permissions.General.MESSAGE_COLOR`|[[Messaging]] in color|
 |`gssentials.slap`|`Permissions.General.SLAP`|[[Slap]]|
