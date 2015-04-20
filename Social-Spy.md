@@ -6,7 +6,6 @@ This command was designed to make notifying every player on the server a walk in
 Granting a player `gssentials.admin.spy.exempt` means that their messages will no longer be broadcasted by socialspy.
 
 ### Aliases
-- `socialspy`
 - `gspy`
 
 ### Configuration
