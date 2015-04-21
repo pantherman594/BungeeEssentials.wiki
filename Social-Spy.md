@@ -1,9 +1,9 @@
-This command was designed to make notifying every player on the server a walk in the park for administrators.
+This module was designed to make inspecting every player extremely simple for administrators.
 
 ### Command
 `spy` is the base command that gets registered, it is associated with the permission nodes `gssentials.admin.spy` and `gssentials.admin.spy.exempt` and has 2 aliases.
 
-Granting a player `gssentials.admin.spy.exempt` means that their messages will no longer be broadcasted by socialspy.
+Granting a player `gssentials.admin.spy.exempt` means that their messages and commands will no longer be broadcasted by socialspy.
 
 ### Aliases
 - `gspy`
@@ -14,6 +14,7 @@ When you first install BungeeEssentials the command will be enabled, though if y
 |Key|Default|
 |---|-------|
 |`spy.message`|`&7[{{ SENDER }} » {{ RECIPIENT }}] &7{{ MESSAGE }}`|
+|`spy.command`|`&7[{{ SENDER }}] &b{{ COMMAND }}`|
 
 When adjusting the message format you may include any [global variables](https://github.com/Albioncode/BungeeEssentials/wiki/Global-Variables) as well as those listed below.
 
