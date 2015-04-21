@@ -30,7 +30,7 @@
 
 #### 1.0.4
 - Improved permission system to be class and static field based  
-- Added [[socialspy]] command  
+- Added [[social spy]] command  
 - Fixed reply system (actually works :stuck_out_tongue_closed_eyes:)  
 - Changed handling of invalid configurations (will now warn users)
 
