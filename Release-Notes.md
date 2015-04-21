@@ -1,6 +1,4 @@
-This page is _probably_ temporary but serves as a changelog for anyone who is interested in it.
-
-#### 1.0.9
+### 1.0.9 (Current)
 - Added the `gssentials.message.color` permission node for sending color messages.
 - Added `/a` and `/sc` added as aliases for staff chat
 
