@@ -8,7 +8,7 @@ This update is a mark of a new era for this plugin, with a new developer!
 - Added the `gssentials.message.color` permission node for sending color messages.
 - Added `/a` and `/sc` added as aliases for staff chat
 
-### 1.0.8a
+#### 1.0.8a
 - Added an option for rule logging  
 - Fixed rules so they will not affect chat unless `spam-chat` and/or `rules-chat` are found in the `enable` list
 
