@@ -2,7 +2,7 @@
 This update is a mark of a new era for this plugin, with a new developer!
 - Improved [[social spy]] to also listen for _any_ command
 - Improved all the commands - well, I didn't. You can change them to fit your own needs now, in the config!
-- Added the COMMAND handler (Thanks to @Bryan and @Darkwingx1999 for the suggestion), where it can execute any **BUNGEE** command.
+- Added the COMMAND handler (Thanks to @Bryan and @Darkwingx1999 for the suggestion), where it can execute any one **BUNGEE** command.
 
 #### 1.0.9
 - Added the `gssentials.message.color` permission node for sending color messages.
