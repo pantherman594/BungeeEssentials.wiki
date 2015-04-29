@@ -1,4 +1,10 @@
-### 2.0.0 (Current)
+### 2.1.0 (Current)
+* Improved Command Spy to have its own command (by default `/commandspy` and `/cspy`) at the request of @BlackBeltPanda
+* Added permissions for Command Spy (`gssentials.spy.command`)
+* Added a join and quit announcer (Thanks @KADIKA661 for the suggestion)
+* Improved custom commands system (they can now be updated with the plugin's reload command)
+
+#### 2.0.0
 This update is a mark of a new era for this plugin, with a new developer!
 - Improved [[social spy]] to also listen for _any_ command
 - Improved all the commands - well, I didn't. You can change them to fit your own needs now, in the config!
