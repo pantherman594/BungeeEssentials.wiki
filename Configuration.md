@@ -16,7 +16,7 @@ Global configuration variables can be found [here](https://github.com/Albioncode
 The most up to date configuration file can always be found [here][updated-config].
 I will try to post the latest configuration file here whenever I update BungeeEssentials, hopefully there shouldn't be any changed for a while though.
 
-#### 2.1.0 configuration
+#### Latest configuration
 ```yml
 enable:
   - staffchat
