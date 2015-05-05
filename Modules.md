@@ -16,8 +16,8 @@ This page isn't really necessary though it documents all possible "modules" that
 - [slap](https://github.com/Albioncode/BungeeEssentials/wiki/Slap)
 - [spy](https://github.com/Albioncode/BungeeEssentials/wiki/Social-Spy)
 - [commandspy](https://github.com/Albioncode/BungeeEssentials/wiki/Social-Spy)
-- joinannounce
-- clean
+- [joinannounce](https://github.com/Albioncode/BungeeEssentials/wiki/Join-Quit-Announcements)
+- [clean](https://github.com/Albioncode/BungeeEssentials/wiki/Clean)
 
 ## Important Notes
 Not all modules are supported by all versions of BungeeEssentials, you can see which ones are included by viewing the `config.yml` included in each tagged version.
