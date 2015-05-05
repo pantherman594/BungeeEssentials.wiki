@@ -38,6 +38,7 @@ enable:
   - spy
   - commandspy
   - joinannounce
+  # - clean
 commands:
   staffchat:
     - 'staffchat'
