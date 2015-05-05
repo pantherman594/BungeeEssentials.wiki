@@ -1,4 +1,15 @@
-### 2.1.0 (Current)
+### 2.1.3 (Current): Fixed spies removed on logout
+Sorry guys for so many updates and bugs :blush:
+* Fixed spies being removed on logout by default (thanks for the report @HYPExMon5ter)
+* Added `clean` module in enabled section (removes spies on logout, for larger servers, not enabled by default)
+
+#### 2.1.2: Fixed quit messages
+* Fixed quit messages, which weren't affected by the enabled section of the config (no need to change anything in your config, thanks to @MeMyself for bringing up the issue!)
+
+#### 2.1.1: Fixed Multilog for CDNS
+* Fixed [issue number 7](https://github.com/Albioncode/BungeeEssentials/issues/7) (so many, right?), where BungeeEssentials would grab a player's ip before a CDN plugin reroutes it (if you don't know what a [CDN](https://en.wikipedia.org/wiki/Content_delivery_network) is, this update probably doesn't affect you)
+
+#### 2.1.0
 * Improved Command Spy to have its own command (by default `/commandspy` and `/cspy`) at the request of @BlackBeltPanda
 * Added permissions for Command Spy (`gssentials.admin.spy.command`)
 * Added a join and quit announcer (Thanks @KADIKA661 for the suggestion)
