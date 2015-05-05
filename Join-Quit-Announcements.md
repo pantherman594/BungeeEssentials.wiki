@@ -1,0 +1,1 @@
+This module was added in version 2.1.0 for Join and Quit messages. It can be enabled or disabled with the `joinannounce` module
