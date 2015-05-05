@@ -1,0 +1,1 @@
+The clean module was added in version 2.1.3 for larger servers with a lot of spies, to remove spies on logout.
