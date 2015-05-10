@@ -11,7 +11,7 @@ When you first install BungeeEssentials the command will be enabled, though if y
 
 |Key|Default|
 |---|-------|
-|`format.alert`|`&8[&a+&8] &7{{ MESSAGE }}`|
+|`format.alert`|`&8[&b!&8] &7{{ MESSAGE }}`|
 
 When adjusting the message format you may include any [global variables](https://github.com/Albioncode/BungeeEssentials/wiki/Global-Variables) as well as those listed below.
 
