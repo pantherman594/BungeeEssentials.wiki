@@ -16,7 +16,11 @@ When you first install BungeeEssentials the command will be enabled, though if y
 |Key|Default|
 |---|-------|
 |`spy.message`|`&7[{{ SENDER }} » {{ RECIPIENT }}] &7{{ MESSAGE }}`|
+|`spy.enabled`|`&aSpy has been enabled`|
+|`spy.disabled`|`&cSpy has been disabled`|
 |`commandspy.command`|`&7[{{ SENDER }}] &b{{ COMMAND }}`|
+|`commandspy.enabled`|`&aCommand Spy has been enabled`|
+|`commandspy.disabled`|`&cCommand Spy has been disabled`|
 
 When adjusting the message format you may include any [global variables](https://github.com/Albioncode/BungeeEssentials/wiki/Global-Variables) as well as those listed below.
 
