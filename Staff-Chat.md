@@ -2,7 +2,7 @@ When making BungeeEssentials I decided that including a way for members of staff
 Currently BungeeEssentials will broadcast the message to everyone online with the appropriate permission node.
 
 ### Command
-`staff` is the base command that gets registered, it is associated with the permission node `gssentials.admin.chat` and has 3 aliases.
+`staffchat` is the base command that gets registered, it is associated with the permission node `gssentials.admin.chat` and has 3 aliases. When the command is run without any arguments, it toggles between staff chat and regular chat. With `/staffchat on` and `/staffchat off`, it turns staff chat on and off, respectively. `/staffchat` followed by a message will be announced to all users with the `gssentials.admin.chat` permission, but does not enable or disable staff chat.
 
 ### Aliases
 - `admin`
@@ -10,11 +10,13 @@ Currently BungeeEssentials will broadcast the message to everyone online with th
 - `sc`
 
 ### Configuration
-When you first install BungeeEssentials the command will be enabled, though if you wish you can disable it by removing `admin` from the `enable` section of the config file.
+When you first install BungeeEssentials the command will be enabled, though if you wish you can disable it by removing `staffchat` from the `enable` section of the config file.
 
 |Key|Default|
 |---|-------|
-|`format.admin`|`&c{{ SERVER }} - {{ SENDER }} » &7{{ MESSAGE }}`|
+|`staffchat.format`|`&c{{ SERVER }} - {{ SENDER }} » &7{{ MESSAGE }}`|
+|`staffchat.enabled`|`&aYou have enabled staff chat!`|
+|`staffchat.disabled`|`&cYou have disabled staff chat!`|
 
 When adjusting the message format you may include any [global variables](https://github.com/Albioncode/BungeeEssentials/wiki/Global-Variables) as well as those listed below.
 
