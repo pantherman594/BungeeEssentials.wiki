@@ -23,30 +23,35 @@ By default BungeeEssentials includes several expressions, though these are mainl
 
 ```yaml
 rules:
-    - pattern: '\bfuck\b'
-      handle: CURSING
-    - pattern: '^(https?:\/\/)?([\da-z\.-]+)\.([a-z\.]{2,6})([\/\w \.-]*)*\/?$'
-      handle: ADVERTISEMENT
-    - pattern: '(?:(?:2(?:[0-4][0-9]|5[0-5])|[0-1]?[0-9]?[0-9])\.){3}(?:(?:2([0-4][0-9]|5[0-5])|[0-1]?[0-9]?[0-9]))'
-      handle: ADVERTISEMENT
-    - pattern: 'asshole'
-      handle: REPLACE
-      replacement: '******'
+  - pattern: '\bfuck\b'
+    handle: CURSING
+  - pattern: '^(https?:\/\/)?([\da-z\.-]+)\.([a-z\.]{2,6})([\/\w \.-]*)*\/?$'
+    handle: ADVERTISEMENT
+  - pattern: '(?:(?:2(?:[0-4][0-9]|5[0-5])|[0-1]?[0-9]?[0-9])\.){3}(?:(?:2([0-4][0-9]|5[0-5])|[0-1]?[0-9]?[0-9]))'
+    handle: ADVERTISEMENT
+  - pattern: 'asshole'
+    handle: REPLACE
+    replacement: '******'
+  - pattern: 'I hate (this|your) server'
+    handle: COMMAND
+    command: 'send {{ SENDER }} lobby'
 ```
 
 For those of you who do not understand regular expressions, the middle two rules block hyperlinks and attempts to also block IPv4 addresses.
 
 #### Handlers
-There are 3 handlers available as of version 1.0.6, they are listed below:
+There are 4 handlers available as of version 2.1.0, they are listed below:
 
 - `ADVERTISEMENT`
 - `CURSING`
 - `REPLACE`
+- `COMMAND`
 
 Replacement offers you the ability to replace the matched text with text of your choice, you can see an example of this above.
 
 The `ADVERTISEMENT` handler will warn a player with whatever you have specified in the configuration file and the `CURSING` handler will also warn the player with whatever you have specified in the configuration file.
 
+Command runs a command whenever the matched text is said, which can be used to deal punishments or notify staff.
 ## Warnings
 By default the configuration file comes loaded with three warnings as displayed below, these can be adjusted as you wish and [[global variables]] may be used should you wish to use them.
 
