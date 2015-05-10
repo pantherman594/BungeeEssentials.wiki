@@ -1,22 +1,23 @@
 #### 2.2.0 (Current): Auto updater, toggleable commands, announcements! (Update your config!)
-> ##### Added
+> **Added**
 * Auto (time-based) announcements (Customizable multi-line messages, delay, and interval)
 * Update checker (will automatically download if there are no config changes, otherwise will notify players with the `gssentials.admin.update` permission on login)
 * Command aliases
 
-> ##### Improved
+> **Improved**
 * Staff chat is now toggleable (if you run `/staffchat` without arguments, it will toggle on/of)
 * `/hide`, `/spy`, `/cspy`, and `/staffchat` now have an on and off switch (`/hide on`, etc)
 * Custom commands are only checked for if enabled in the config
 * Hiders, Spies, and Command Spies, and Staff Chatters are now saved on Bungee shutdown and BungeeEssentials reload (can't do anything about crashes, sorry)
 
-> ##### Fixed
+> **Fixed**
 * Error when there is no command set: instead it now warns in the console and reverts to default
 * Rules now are reloaded with `/gssreload`
 
 > **[Config changes](https://github.com/Fireflies/BungeeEssentials/commit/cd4e2bc557dcf252961dc577467d75de6d01dbfa)**
 
-#### 2.1.4: 
+#### 2.1.4: Fixed rules with spaces
+* Fixed rules with spaces not being detected
 
 #### 2.1.3: Fixed spies removed on logout
 Sorry guys for so many updates and bugs :blush:
