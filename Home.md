@@ -7,7 +7,7 @@ tl;dr BungeeEssentials is a (BungeeCord based) remake of this plugin that I hope
 
 ### Support
 
-If you like the project and it's helped you out then please consider donating ([here][donate]* for PantherMan594 (current dev) or [here][donate2] for charries96 (Original Author) to show your appreciation, though regardless of whether you donate or not, your experience with BungeeEssentials will always be of the highest quality.
+If you like the project and it's helped you out then please consider donating ([here* for PantherMan594][donate]* (current dev) or [here for charries96][donate2] (Original Author) to show your appreciation, though regardless of whether you donate or not, your experience with BungeeEssentials will always be of the highest quality.
 
 *The name will say "SupernovaPvP" as I'm using my server's PayPal account, sorry if this creates any confusion
 
