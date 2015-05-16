@@ -1,1 +1,1 @@
-This project is maintained during my free time, whilst I do enjoy working on it I do like to do things other than developing so excuse me if updates are slow at any time. :stuck_out_tongue_winking_eye: 
+This project is maintained during my free time, whilst I do enjoy working on it I do like to do things other than developing so excuse me if updates are slow at any time. :stuck_out_tongue_winking_eye: :stuck_out_tongue_winking_eye: 
