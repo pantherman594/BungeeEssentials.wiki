@@ -1,4 +1,4 @@
-All permissions used in BungeeEssentials can be found in [this file](https://github.com/Albioncode/BungeeEssentials/blob/master/src/main/java/de/albionco/gssentials/Permissions.java), the permissions are fairly straight forward and it should be easy to work out where they are meant to be used.
+All permissions used in BungeeEssentials can be found in [this file](https://github.com/Fireflies/BungeeEssentials/blob/master/src/main/java/de/albionco/gssentials/utils/Permissions.java), the permissions are fairly straight forward and it should be easy to work out where they are meant to be used.
 
 ## Administrative
 
