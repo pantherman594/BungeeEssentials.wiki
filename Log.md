@@ -1,0 +1,1 @@
+BungeeEssentials provides a module (can be disabled by removing `fulllog` from `enable` in your config) that logs all commands, chats, joins, quits, and server switches to the BungeeCord server console, providing easy access to everything a player does. It logs these from any server (supports both Bungee AND Spigot!).
