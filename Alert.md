@@ -4,7 +4,7 @@ This command was designed to make notifying every player on the server a walk in
 `alert` is the base command that gets registered, it is associated with the permission node `gssentials.admin.alert` and has a single alias.
 
 ### Aliases
-- `galert`
+- `broadcast`
 
 ### Configuration
 When you first install BungeeEssentials the command will be enabled, though if you wish you can disable it by removing `alert` from the `enable` section of the config file.
