@@ -5,7 +5,7 @@ This page isn't really necessary though it documents all possible "modules" that
 |------|-----------|
 |[[Alert]]|Broadcast a message across all servers, to everyone!|
 |[[Announcement]]|Automatic broadcasts across all servers.|
-|[Command Spy](Social-Spy|Watch all executed commands.|
+|[Command Spy](Social-Spy)|Watch all executed commands.|
 |[[Hide]]|Hides staff from /glist, the server count (multiplayer menu), and tab completions.|
 |[[Join Announce]]|Global announcements on player join/quit.|
 |[[Lookup]]|Lookup a player's full name from the first few letters.|
