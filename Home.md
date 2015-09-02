@@ -48,7 +48,7 @@ These commands are all customizable in the config, and are activated if the corr
 |Staff Chat|`/staffchat [on|off|msg]`|`gssentials.admin.chat`|
 |Alert|`/alert <msg>`|`gssentials.admin.alert`|
 |Find|`/find <player>`|`gssentials.find`|
-|Hide|`/hide`|`gssentials.admin.hide`|
+|Hide|`/hide [on|off]`|`gssentials.admin.hide`|
 |Join|`/join <player>`|`gssentials.join`|
 |List|`/glist`|`gssentials.list`, `gssentials.list.offline` (list offline servers), `gssentials.list.restricted` (list restricted servers)|
 |Message|`/message <player> <msg>`, `/reply <msg>`|`gssentials.message`, `gssentials.message.color`|
