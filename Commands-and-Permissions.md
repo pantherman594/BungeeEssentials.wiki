@@ -1,4 +1,4 @@
-BungeeEssentials comes packed with some great commands, the best ones being the cross-server communication ones such as `/message`and `/staff`, as well as several others. All commands can be changed via the [config](Configuration).
+BungeeEssentials comes packed with some great commands, the best ones being the cross-server communication ones such as `/message`and `/staff`, as well as several others. All commands and their aliases can be changed via the [config](Configuration).
 
 |Module|Command|Permissions|
 |------|-------|----------|
