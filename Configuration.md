@@ -9,7 +9,7 @@ If I am trying to talk about `keyTwo` which is "inside" (_for lack of a better w
 
 ## Global Variables
 
-Global configuration variables can be found [here](https://github.com/Albioncode/BungeeEssentials/wiki/Global-Variables), it does not matter where you place them as they should always be formatted appropriately.
+Global configuration variables can be found [here](https://github.com/PantherMan594/BungeeEssentials/wiki/Global-Variables), it does not matter where you place them as they should always be formatted appropriately.
 
 ## Default configuration
 
@@ -19,43 +19,68 @@ I will try to post the latest configuration file here whenever I update BungeeEs
 #### Latest configuration
 ```yml
 enable:
-  - staffchat
   - alert
-  - find
+  - announcement
+  - commandspy
   - hide
-  - join
-  - list
-  - log
-  - message
-  - multilog
-  - rules
-  - rules-chat
+  - joinannounce
+  - lookup
+  - mute
   - send
   - sendall
+  - spy
+  - staffchat
+  - chat
+  - find
+  - ignore
+  - join
+  - list
+  - message
+  - slap
+  - aliases
+  #- betaupdates
+  #- clean
+  - fulllog
+  - log
+  #- multilog
+  - rules
+  - rules-chat
   - spam
   - spam-chat
-  - slap
-  - spy
-  - commandspy
-  - joinannounce
-  - announcement
   - updater
-  - aliases
-  # - clean
 commands:
+  alert:
+    - 'alert'
+    - 'broadcast'
+  commandspy:
+    - 'commandspy'
+    - 'cspy'
+  hide:
+    - 'hide'
+  lookup:
+    - 'lookup'
+  mute:
+    - 'bmute'
+  send:
+    - 'send'
+  sendall:
+    - 'sendall'
+  spy:
+    - 'spy'
+    - 'socialspy'
   staffchat:
     - 'staffchat'
     - 'admin'
     - 'a'
     - 'sc'
-  alert:
-    - 'alert'
-    - 'broadcast'
+  chat:
+    - 'g'
+    - 'global'
   find:
     - 'find'
     - 'whereis'
-  hide:
-    - 'hide'
+  ignore:
+    - 'bignore'
   join:
     - 'join'
   list:
@@ -74,90 +99,23 @@ commands:
   reply:
     - 'reply'
     - 'r'
-  send:
-    - 'send'
-  sendall:
-    - 'sendall'
   slap:
     - 'slap'
     - 'uslap'
     - 'smack'
-  spy:
-    - 'spy'
-    - 'socialspy'
-  commandspy:
-    - 'commandspy'
-    - 'cspy'
   reload:
     - 'gssreload'
 aliases:
   - alias: 'greet'
     commands:
-      - 'msg {0} Hey! How are you doing today?'
+      - 'msg {0} Hey! How are you doing today? I was at {{ SERVER }} but I''m coming to join you!'
       - 'join {0}'
   - alias: 'disappear'
     commands:
       - 'spy'
       - 'cspy'
       - 'hide'
-format:
-  alert: '&8[&b!&8] &7{{ MESSAGE }}'
-  join: '&8[&a+&8] &7{{ PLAYER }}'
-  quit: '&8[&c-&8] &7{{ PLAYER }}'
-  find: '&e{{ PLAYER }} &ais playing on &e{{ SERVER }}'
-  message: '&a({{ SERVER }}) &7[{{ SENDER }} » {{ RECIPIENT }}] &f{{ MESSAGE }}'
-  send: '&aSending &e{{ PLAYER }} &ato server &e{{ SERVER }}'
-warnings:
-  similarity: '&cPlease do not spam other players!'
-  swearing: '&cPlease do not swear at other players!'
-  advertising: '&cPlease do not advertise other servers!'
-rules:
-  - pattern: '\bfuck\b'
-    handle: CURSING
-  - pattern: '^(https?:\/\/)?([\da-z\.-]+)\.([a-z\.]{2,6})([\/\w \.-]*)*\/?$'
-    handle: ADVERTISEMENT
-  - pattern: '(?:(?:2(?:[0-4][0-9]|5[0-5])|[0-1]?[0-9]?[0-9])\.){3}(?:(?:2([0-4][0-9]|5[0-5])|[0-1]?[0-9]?[0-9]))'
-    handle: ADVERTISEMENT
-  - pattern: 'asshole'
-    handle: REPLACE
-    replacement: '******'
-  - pattern: 'I hate (this|your) server'
-    handle: COMMAND
-    command: 'send {{ SENDER }} lobby'
-staffchat:
-  message: '&c{{ SERVER }} - {{ SENDER }} » &7{{ MESSAGE }}'
-  enabled: '&aYou have enabled staff chat!'
-  disabled: '&cYou have disabled staff chat!'
-list:
-  header: '&aServers:'
-  body: '&a- {{ SERVER }} {{ DENSITY }}'
-multilog:
-  limit: 3
-  kicked: '&cMaximum number of connections reached!'
-spy:
-  message: '&7[{{ SENDER }} » {{ RECIPIENT }}] &7{{ MESSAGE }}'
-  enabled: '&aSpy has been enabled'
-  disabled: '&cSpy has been disabled'
-commandspy:
-  command: '&7[{{ SENDER }}] &b{{ COMMAND }}'
-  enabled: '&aCommand Spy has been enabled'
-  disabled: '&cCommand Spy has been disabled'
-hide:
-  enabled: '&aYou are now hidden from all players!'
-  disabled: '&cYou are now visible to all players!'
-errors:
-  invalid: '&cInvalid arguments provided.'
-  offline: '&cSorry, that player is offline.'
-  slap: '&cYou are unworthy of slapping people.'
-  messages: '&cNobody has messaged you recently.'
-announcements:
-# Time measured in seconds
-  - delay: 30
-    interval: 60
-    message: 'Vote for our server for great rewards!'
-  - delay: 0
-    interval: 60
-    message: 'Donate to support our server!\n&f&ndonate.myserver.com'
+configversion: 2.4.5
 ```
 
-[updated-config]: https://github.com/Albioncode/BungeeEssentials/blob/master/src/main/resources/config.yml
+[updated-config]: https://github.com/PantherMan594/BungeeEssentials/blob/master/src/main/resources/config.yml
