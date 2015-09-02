@@ -18,7 +18,7 @@ When you first install BungeeEssentials the command will be enabled, though if y
 |`staffchat.enabled`|`&aYou have enabled staff chat!`|
 |`staffchat.disabled`|`&cYou have disabled staff chat!`|
 
-When adjusting the message format you may include any [global variables](https://github.com/Albioncode/BungeeEssentials/wiki/Global-Variables) as well as those listed below.
+When adjusting the message format you may include any [global variables](https://github.com/PantherMan594/BungeeEssentials/wiki/Global-Variables) as well as those listed below.
 
 |Variable|Replacement|
 |---------|-----------|
