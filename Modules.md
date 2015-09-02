@@ -27,10 +27,10 @@ This page isn't really necessary though it documents all possible "modules" that
 |[Full Log](Log)|Logs chats, commands, joins/quits, and server changes to console.|
 |[[Log]]|Logs chats and broken (chat) rules to chat.log.|
 |[[Multilog]]|(WIP, disabled by default) Prevent too many players with the same ip (bots prevention)|
-|[[Rules]]|Prevent swearing and advertising in messages with regex rules.|
-|[[Rules]] (Chat)|Same as above, but with all chat (except staff chat).|
-|[[Spam]]|Prevents players from spamming messages repeatedly.|
-|[[Spam]] (Chat)|Same as above, but with all chat (except staff chat).|
+|[Rules](Message-Filtering)|Prevent swearing and advertising in messages with regex rules.|
+|[Rules](Message-Filtering) (Chat)|Same as above, but with all chat (except staff chat).|
+|[Spam](Message-Filtering)|Prevents players from spamming messages repeatedly.|
+|[Spam](Message-Filtering) (Chat)|Same as above, but with all chat (except staff chat).|
 |[[Updater]]|Automatically downloads BungeeEssentials updates.|
 
 ## Important Notes
