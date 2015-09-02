@@ -16,7 +16,7 @@ When you first install BungeeEssentials the command will be enabled, though if y
 When adjusting the message format you may include any [global variables](https://github.com/PantherMan594/BungeeEssentials/wiki/Global-Variables) as well as those listed below.
 
 |Variable|Replacement|
-|---------|-----------|
+|--------|-----------|
 |`{{ SERVER }}`|The name of the [`ServerInfo`](http://ci.md-5.net/job/BungeeCord/ws/api/target/apidocs/net/md_5/bungee/api/config/ServerInfo.html) where the message originated|
 |`{{ SENDER }}`|The name of the [`CommandSender`](http://ci.md-5.net/job/BungeeCord/ws/api/target/apidocs/net/md_5/bungee/api/CommandSender.html) that the message originates from|
 |`{{ MESSAGE }}`|The message that was sent|
