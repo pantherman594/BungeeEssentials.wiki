@@ -49,7 +49,7 @@ These commands are all customizable in the config, and are activated if the corr
 |Alert|`/alert <msg>`|`gssentials.admin.alert`|
 |Command Spy|`/commandspy [on|off]`|`gssentials.admin.spy.command`, `gssentials.admin.spy.exempt`|
 |Hide|`/hide [on|off]`|`gssentials.admin.hide`|
-|Join Announce|None|`gssentials.announce.join`, `gssentials.announce.quit|
+|Join Announce|None|`gssentials.announce.join`, `gssentials.announce.quit`|
 |Lookup|`/lookup <beginning of name>`|`gssentials.admin.lookup`|
 |Mute|`/mute <player>`|`gssentials.admin.mute`, `gssentials.admin.mute.exempt`, `gssentials.admin.notify`|
 |Send|`/send <player> <server>`|`gssentials.admin.send`|
