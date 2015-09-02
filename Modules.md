@@ -1,23 +1,37 @@
 This page isn't really necessary though it documents all possible "modules" that can be added to/removed from the `enable` list in the configuration file.
 
 ## Modules
-- [admin](https://github.com/Albioncode/BungeeEssentials/wiki/Staff-Chat)
-- [alert](https://github.com/Albioncode/BungeeEssentials/wiki/Alert)
-- [find](https://github.com/Albioncode/BungeeEssentials/wiki/Find)
-- [hide](https://github.com/Albioncode/BungeeEssentials/wiki/Hide)
-- [join](https://github.com/Albioncode/BungeeESsentials/wiki/Join)
-- [list](https://github.com/Albioncode/BungeeEssentials/wiki/Server-List)
-- [message](https://github.com/Albioncode/BungeeEssentials/wiki/Messaging)
-- [multilog](https://github.com/Albioncode/BungeeEssentials/wiki/Message-Filtering)
-- [rules](https://github.com/Albioncode/BungeeEssentials/wiki/Message-Filtering)
-- [send](https://github.com/Albioncode/BungeeEssentials/wiki/Send)
-- [sendall](https://github.com/Albioncode/BungeeEssentials/wiki/Send)
-- [spam](https://github.com/Albioncode/BungeeEssentials/wiki/Message-Filtering)
-- [slap](https://github.com/Albioncode/BungeeEssentials/wiki/Slap)
-- [spy](https://github.com/Albioncode/BungeeEssentials/wiki/Social-Spy)
-- [commandspy](https://github.com/Albioncode/BungeeEssentials/wiki/Social-Spy)
-- [joinannounce](https://github.com/Albioncode/BungeeEssentials/wiki/Join-Quit-Announcements)
-- [clean](https://github.com/Albioncode/BungeeEssentials/wiki/Clean)
+|Module|Description|
+|------|-----------|
+|[[Alert]]|Broadcast a message across all servers, to everyone!|
+|[[Announcement]]|Automatic broadcasts across all servers.|
+|[Command Spy](Social-Spy|Watch all executed commands.|
+|[[Hide]]|Hides staff from /glist, the server count (multiplayer menu), and tab completions.|
+|[[Join Announce]]|Global announcements on player join/quit.|
+|[[Lookup]]|Lookup a player's full name from the first few letters.|
+|[[Mute]]|Mute all of players' chat.|
+|[[Send]]|Send a player to a server|
+|[Send All](Send)|Send all players (or all on a specific server) to another server.|
+|[Spy](Social-Spy)|Watch all private messages from players.|
+|[[Staff Chat]]|Provides an easy place for your staff to communicate privately.|
+|[[Chat]]|Global chat.|
+|[[Find]]|Allows players to see what server another player is on.|
+|[[Ignore]]|Ignore players from global chat and messages.|
+|[[Join]]|Allows players to join the server another player is on.|
+|[[List]]|Provides a list of servers and the number of players in each.|
+|[[Message]]|Private message players (works across servers).|
+|[[Slap]]|Slap any player!|
+|[[Aliases]]|Create your own commands that run other command(s).|
+|Beta Updates|Downloads **beta** (NOT FULLY TESTED) updates. (Yay if you enabled this! Help me wheedle out bugs!)|
+|Clean|Removes a player's recent messages (for spam and /r) and status of spy, command spy, and hide (for larger servers).|
+|[Full Log](Log)|Logs chats, commands, joins/quits, and server changes to console.|
+|[[Log]]|Logs chats and broken (chat) rules to chat.log.|
+|[[Multilog]]|(WIP, disabled by default) Prevent too many players with the same ip (bots prevention)|
+|[[Rules]]|Prevent swearing and advertising in messages with regex rules.|
+|[[Rules]] (Chat)|Same as above, but with all chat (except staff chat).|
+|[[Spam]]|Prevents players from spamming messages repeatedly.|
+|[[Spam]] (Chat)|Same as above, but with all chat (except staff chat).|
+|[[Updater]]|Automatically downloads BungeeEssentials updates.|
 
 ## Important Notes
 Not all modules are supported by all versions of BungeeEssentials, you can see which ones are included by viewing the `config.yml` included in each tagged version.
