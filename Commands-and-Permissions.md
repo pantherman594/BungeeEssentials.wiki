@@ -21,4 +21,4 @@ BungeeEssentials comes packed with some great commands, the best ones being the 
 |[[Slap]]|`/slap <player>`|`gssentials.slap`|
 |[[Aliases]]|Varies|`gssentials.alias` (all aliases), `gssentials.alias.AliasName` (a specific alias)|
 |[[Reload]] (reloads BungeeEssentials's config)|`/gssreload`|`gssentials.admin.reload`|
-|[[Rules](Message-Filtering)|None|`gssentials.admin.notify`, `gssentials.admin.bypass-filter`|
+|[Rules](Message-Filtering)|None|`gssentials.admin.notify`, `gssentials.admin.bypass-filter`|
