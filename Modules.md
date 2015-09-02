@@ -25,7 +25,7 @@ This page isn't really necessary though it documents all possible "modules" that
 |Beta Updates|Downloads **beta** (NOT FULLY TESTED) updates. (Yay if you enabled this! Help me wheedle out bugs!)|
 |Clean|Removes a player's recent messages (for spam and /r) and status of spy, command spy, and hide (for larger servers).|
 |[Full Log](Log)|Logs chats, commands, joins/quits, and server changes to console.|
-|[[Log]]|Logs chats and broken (chat) rules to chat.log.|
+|[Log](Message-Filtering#logging)|Logs chats and broken (chat) rules to chat.log.|
 |[[Multilog]]|(WIP, disabled by default) Prevent too many players with the same ip (bots prevention)|
 |[Rules](Message-Filtering)|Prevent swearing and advertising in messages with regex rules.|
 |[Rules](Message-Filtering) (Chat)|Same as above, but with all chat (except staff chat).|
