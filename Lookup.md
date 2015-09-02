@@ -4,7 +4,7 @@ Need to ban or reward a player, but forgot his/her full name? This command is he
 `lookup` is the base command that gets registered, it is associated with the permission node `gssentials.admin.lookup`.
 
 ### Configuration
-When you first install BungeeEssentials the command will be enabled, though if you wish you can disable it by removing `alert` from the `enable` section of the config file.
+When you first install BungeeEssentials the command will be enabled, though if you wish you can disable it by removing `lookup` from the `enable` section of the config file.
 
 |Key|Default|
 |---|-------|
