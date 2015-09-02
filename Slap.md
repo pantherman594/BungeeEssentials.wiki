@@ -5,7 +5,7 @@ There's always that one person that gets on our nerves, especially when we're tr
 
 ### Aliases
 - `uslap`
-- ``smack`
+- `smack`
 
 ### Configuration
 When you first install BungeeEssentials the command will be enabled, though if you wish you can disable it by removing `slap` from the `enable` section of the config file.
