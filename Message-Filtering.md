@@ -3,7 +3,7 @@
 As of version 1.0.6, BungeeEssentials implements a very basic antispam feature which calculates the levenshtein distance of the current message and previous message, this helps to prevent spam as messages that are considered to be an 85% match or higher will be blocked and the player will be presented a message asking them not to spam.
 
 Unfortunately this makes mass messaging a pain, though it is a trade off for having the functionality there.
-You can bypass the filter by granting yourself the appropriate permission from the [[permissions]] page.
+You can bypass the filter by granting yourself the appropriate permission from the [permissions](Commands-and-Permissions) page.
 
 You can disable this feature by removing `spam` from your `enable` list.
 Find out more on the [[modules]] page.
