@@ -1,18 +1,24 @@
-BungeeEssentials comes packed with some great commands, the best ones being the cross-server communication ones such as `/message`and `/staff` amongst several others.
+BungeeEssentials comes packed with some great commands, the best ones being the cross-server communication ones such as `/message`and `/staff`, as well as several others.
 
-## All Commands
-#### Administrative
-- [[Alert]]
-- [[Hide]]
-- [[Send]] (includes the `/sendall <server>` command)
-- [[Staff Chat]]
-- [[Social Spy]]
-
-#### General
-- [[Server List]]
-- [[Messaging]]
-- [[Find]]
-- [[Join]]
-
-#### Entertainment
-- [[Slap]]
+|Module|Command|Permission|
+|------|-------|----------|
+|[[Alert]]|`/alert <msg>`|`gssentials.admin.alert`|
+|[[Command Spy]]|`/commandspy [on|off]`|`gssentials.admin.spy.command`, `gssentials.admin.spy.exempt`|
+|[[Hide]]|`/hide [on|off]`|`gssentials.admin.hide`|
+|[[Join Announce]]|None|`gssentials.announce.join`, `gssentials.announce.quit`|
+|[[Lookup]]|`/lookup <beginning of name>`|`gssentials.admin.lookup`|
+|[[Mute]]|`/mute <player>`|`gssentials.admin.mute`, `gssentials.admin.mute.exempt`, `gssentials.admin.notify`|
+|[[Send]]|`/send <player> <server>`|`gssentials.admin.send`|
+|[[Send All]]|`/sendall [fromServer] <toServer>`|`gssentials.admin.sendall`|
+|[[Spy]]|`/spy [on|off]`|`gssentials.admin.spy`, `gssentials.admin.spy.exempt`|
+|[[Staff Chat]]|`/staffchat [on|off|msg]`|`gssentials.admin.chat`|
+|[[Chat]]|`/g [on|off|msg]`|`gssentials.chat`|
+|[[Find]]|`/find <player>`|`gssentials.find`|
+|[[Ignore]]|`/ignore <player>`|`gssentials.admin.ignore`|
+|[[Join]]|`/join <player>`|`gssentials.join`|
+|[[List]]|`/glist`|`gssentials.list`, `gssentials.list.offline` (list offline servers), `gssentials.list.restricted` (list restricted servers)|
+|[[Message]]|`/message <player> <msg>`, `/reply <msg>`|`gssentials.message`, `gssentials.message.color`|
+|[[Slap]]|`/slap <player>`|`gssentials.slap`|
+|[[Aliases]]|Varies|`gssentials.alias` (all aliases), `gssentials.alias.AliasName` (a specific alias)|
+|[[Reload]] (reloads BungeeEssentials's config)|`/gssreload`|`gssentials.admin.reload`|
+|[[Rules]]|None|`gssentials.admin.notify`, `gssentials.admin.bypass-filter`|
