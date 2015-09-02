@@ -61,7 +61,7 @@ These commands are all customizable in the config, and are activated if the corr
 |Join Announce|None|`gssentials.announce.join`, `gssentials.announce.quit|
 |Aliases|Varies|`gssentials.alias` (all aliases), `gssentials.alias.AliasName` (a specific alias)|
 |Chat|`/g [on|off|msg]`|`gssentials.chat`|
-|Lookup|`/lookup <player>`|`gssentials.admin.lookup`|
+|Lookup|`/lookup <beginning of name>`|`gssentials.admin.lookup`|
 |Ignore|`/ignore <player>`|`gssentials.admin.ignore`|
 |Mute|`/mute <player>`|`gssentials.admin.mute`, `gssentials.admin.mute.exempt`, `gssentials.admin.notify`|
 |Reload (reloads BungeeEssentials's config)|`/gssreload`|`gssentials.admin.reload`|
