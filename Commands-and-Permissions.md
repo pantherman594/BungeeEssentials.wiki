@@ -9,7 +9,7 @@ BungeeEssentials comes packed with some great commands, the best ones being the 
 |[[Lookup]]|`/lookup <beginning of name>`|`gssentials.admin.lookup`|
 |[[Mute]]|`/mute <player>`|`gssentials.admin.mute`, `gssentials.admin.mute.exempt`, `gssentials.admin.notify`|
 |[[Send]]|`/send <player> <server>`|`gssentials.admin.send`|
-|[[Send All]]|`/sendall [fromServer] <toServer>`|`gssentials.admin.sendall`|
+|[Send All](Send)|`/sendall [fromServer] <toServer>`|`gssentials.admin.sendall`|
 |[Spy](Social-Spy)|`/spy [on|off]`|`gssentials.admin.spy`, `gssentials.admin.spy.exempt`|
 |[[Staff Chat]]|`/staffchat [on|off|msg]`|`gssentials.admin.chat`|
 |[[Chat]]|`/g [on|off|msg]`|`gssentials.chat`|
