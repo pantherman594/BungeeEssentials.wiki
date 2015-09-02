@@ -19,7 +19,7 @@ This page isn't really necessary though it documents all possible "modules" that
 |[[Ignore]]|Ignore players from global chat and messages.|
 |[[Join]]|Allows players to join the server another player is on.|
 |[List](Server-List)|Provides a list of servers and the number of players in each.|
-|[[Message]]|Private message players (works across servers).|
+|[Message](Messaging)|Private message players (works across servers).|
 |[[Slap]]|Slap any player!|
 |[[Aliases]]|Create your own commands that run other command(s).|
 |Beta Updates|Downloads **beta** (NOT FULLY TESTED) updates. (Yay if you enabled this! Help me wheedle out bugs!)|
