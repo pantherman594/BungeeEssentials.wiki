@@ -17,7 +17,7 @@ BungeeEssentials comes packed with some great commands, the best ones being the 
 |[[Ignore]]|`/ignore <player>`|`gssentials.admin.ignore`|
 |[[Join]]|`/join <player>`|`gssentials.join`|
 |[List](Server-List)|`/glist`|`gssentials.list`, `gssentials.list.offline` (list offline servers), `gssentials.list.restricted` (list restricted servers)|
-|[[Message]]|`/message <player> <msg>`, `/reply <msg>`|`gssentials.message`, `gssentials.message.color`|
+|[Message](Messaging)|`/message <player> <msg>`, `/reply <msg>`|`gssentials.message`, `gssentials.message.color`|
 |[[Slap]]|`/slap <player>`|`gssentials.slap`|
 |[[Aliases]]|Varies|`gssentials.alias` (all aliases), `gssentials.alias.AliasName` (a specific alias)|
 |[[Reload]] (reloads BungeeEssentials's config)|`/gssreload`|`gssentials.admin.reload`|
