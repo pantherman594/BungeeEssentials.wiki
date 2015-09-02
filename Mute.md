@@ -1,7 +1,7 @@
 If a player is being disrespectful, stopping him/her is very easy with the mute command.
 
 ### Command
-`mute` is the base command that gets registered, it is associated with the permission node `gssentials.admin.mute`. Staff with the `gssentials.admin.notify` permission will be notified on a mute, as well as the muted player's attempts at speaking while muted. The `gssentials.admin.mute.exempt` permission node prevents a player from being muted.
+`bmute` is the base command that gets registered, it is associated with the permission node `gssentials.admin.mute`. Staff with the `gssentials.admin.notify` permission will be notified on a mute, as well as the muted player's attempts at speaking while muted. The `gssentials.admin.mute.exempt` permission node prevents a player from being muted.
 
 ### Configuration
 When you first install BungeeEssentials the command will be enabled, though if you wish you can disable it by removing `mute` from the `enable` section of the config file.
