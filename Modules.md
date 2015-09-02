@@ -18,7 +18,7 @@ This page isn't really necessary though it documents all possible "modules" that
 |[[Find]]|Allows players to see what server another player is on.|
 |[[Ignore]]|Ignore players from global chat and messages.|
 |[[Join]]|Allows players to join the server another player is on.|
-|[[List]]|Provides a list of servers and the number of players in each.|
+|[List](Server-List)|Provides a list of servers and the number of players in each.|
 |[[Message]]|Private message players (works across servers).|
 |[[Slap]]|Slap any player!|
 |[[Aliases]]|Create your own commands that run other command(s).|
