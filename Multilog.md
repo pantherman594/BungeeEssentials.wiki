@@ -1,0 +1,1 @@
+This module is still buggy, but in theory it prevents too many players from logging in with the same ip (max configurable).
