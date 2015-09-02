@@ -1,6 +1,6 @@
 BungeeEssentials comes packed with some great commands, the best ones being the cross-server communication ones such as `/message`and `/staff`, as well as several others.
 
-|Module|Command|[[Permissions]]|
+|Module|Command|Permissions|
 |------|-------|----------|
 |[[Alert]]|`/alert <msg>`|`gssentials.admin.alert`|
 |[[Command Spy]]|`/commandspy [on|off]`|`gssentials.admin.spy.command`, `gssentials.admin.spy.exempt`|
