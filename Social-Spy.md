@@ -8,7 +8,9 @@ Granting a player `gssentials.admin.spy.exempt` means that their messages and co
 Additionally, there is a command spy, associated with the permission node `gssentials.admin.spy.command`, and activated by `/commandspy`, to spy on all the commands executed by players.
 
 ### Aliases
-- `gspy`
+- `socialspy`
+
+- `cspy`
 
 ### Configuration
 When you first install BungeeEssentials the command will be enabled, though if you wish you can disable it by removing `spy` and/or `commandspy` from the `enable` section of the config file.
@@ -22,7 +24,7 @@ When you first install BungeeEssentials the command will be enabled, though if y
 |`commandspy.enabled`|`&aCommand Spy has been enabled`|
 |`commandspy.disabled`|`&cCommand Spy has been disabled`|
 
-When adjusting the message format you may include any [global variables](https://github.com/Albioncode/BungeeEssentials/wiki/Global-Variables) as well as those listed below.
+When adjusting the message format you may include any [[global variables]] as well as those listed below.
 
 |Variable|Replacement|
 |--------|-----------|
