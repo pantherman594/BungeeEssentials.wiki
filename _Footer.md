@@ -1,1 +1,1 @@
-Project initially created by @Fireflies, maintained by @PantherMan594!
+Project initially created by Fireflies, maintained by PantherMan594!
