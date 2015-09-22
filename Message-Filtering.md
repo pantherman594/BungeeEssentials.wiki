@@ -52,6 +52,9 @@ Replacement offers you the ability to replace the matched text with text of your
 The `ADVERTISEMENT` handler will warn a player with whatever you have specified in the configuration file and the `CURSING` handler will also warn the player with whatever you have specified in the configuration file.
 
 Command runs a command whenever the matched text is said, which can be used to deal punishments or notify staff.
+## Banned Words
+Banned words allows a server owner to easily ban words (hence the name) by simply adding it to a list of words, no regex knowledge needed. Whenever any of those words or variations of them (asdf, asssddf, as_dd_f, etc will be blocked with the word "asdf") are said in a chat or message, they will be replaced with the replacement string (configurable).
+
 ## Warnings
 By default the configuration file comes loaded with three warnings as displayed below, these can be adjusted as you wish and [[global variables]] may be used should you wish to use them.
 
