@@ -35,10 +35,10 @@ BungeeEssentials has many modules that can be enabled, disabled or tweaked to yo
 |Clean|Removes a player's recent messages (for spam and /r) and status of spy, command spy, and hide (for larger servers).|
 |[Full Log](Log)|Logs chats, commands, joins/quits, and server changes to console.|
 |[Log](Message-Filtering#logging)|Logs chats and broken (chat) rules to chat.log.|
-|[Rules](Message-Filtering)|Prevent swearing and advertising in messages with regex rules.|
+|[Rules](Message-Filtering)|Prevent swearing and advertising in private messages with regex rules.|
 |[Rules](Message-Filtering) (Chat)|Same as above, but with all chat (except staff chat).|
-|[Spam](Message-Filtering)|Prevents players from spamming messages repeatedly.|
-|[Spam](Message-Filtering) (Chat)|Same as above, but with all chat (except staff chat).|
+|[Spam](Message-Filtering)|Prevents players from spamming private messages repeatedly.|
+|[Spam](Message-Filtering) (Chat)|Same as above, but with all public chat.|
 |[Spam](Message-Filtering)|Prevents players from spamming commands repeatedly.|
 |[[Updater]]|Automatically downloads BungeeEssentials updates.|
 
