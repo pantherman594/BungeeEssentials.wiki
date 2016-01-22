@@ -9,7 +9,6 @@ Additionally, there is a command spy, associated with the permission node `gssen
 
 ### Aliases
 - `socialspy`
-
 - `cspy`
 
 ### Configuration
