@@ -4,8 +4,10 @@ This page isn't really necessary though it documents all possible "modules" that
 |Module|Description|
 |------|-----------|
 |[[Alert]]|Broadcast a message across all servers, to everyone!|
+|[[Auto redirect]]|Automatically redirect players who connected with an ip like `[NAME].your.server` to that server.|
 |[[Announcement]]|Automatic broadcasts across all servers.|
 |[Command Spy](Social-Spy)|Watch all executed commands.|
+|[[Fast relog]]|Prevents players from quickly disconnecting and reconnecting.|
 |[[Hide]]|Hides staff from /glist, the server count (multiplayer menu), and tab completions.|
 |[[Join Announce]]|Global announcements on player join/quit.|
 |[[Lookup]]|Lookup a player's full name from the first few letters.|
@@ -26,11 +28,11 @@ This page isn't really necessary though it documents all possible "modules" that
 |Clean|Removes a player's recent messages (for spam and /r) and status of spy, command spy, and hide (for larger servers).|
 |[Full Log](Log)|Logs chats, commands, joins/quits, and server changes to console.|
 |[Log](Message-Filtering#logging)|Logs chats and broken (chat) rules to chat.log.|
-|[[Multilog]]|(WIP, disabled by default) Prevent too many players with the same ip (bots prevention)|
 |[Rules](Message-Filtering)|Prevent swearing and advertising in messages with regex rules.|
 |[Rules](Message-Filtering) (Chat)|Same as above, but with all chat (except staff chat).|
 |[Spam](Message-Filtering)|Prevents players from spamming messages repeatedly.|
 |[Spam](Message-Filtering) (Chat)|Same as above, but with all chat (except staff chat).|
+|[Spam](Message-Filtering)|Prevents players from spamming commands repeatedly.|
 |[[Updater]]|Automatically downloads BungeeEssentials updates.|
 
 ## Important Notes
