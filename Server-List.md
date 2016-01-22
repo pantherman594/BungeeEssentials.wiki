@@ -25,3 +25,4 @@ When adjusting the message format you may include any [global variables](https:/
 |---------|-----------|
 |`{{ COUNT }}`|The number of online (and non-hidden) [`ProxiedPlayer`](http://ci.md-5.net/job/BungeeCord/ws/api/target/apidocs/net/md_5/bungee/api/connection/ProxiedPlayer.html) returned by the relevant [`ServerInfo`](http://ci.md-5.net/job/BungeeCord/ws/api/target/apidocs/net/md_5/bungee/api/config/ServerInfo.html)object|
 |`{{ DENSITY }}`|See `{{ COUNT }}`, `{{ DENSITY }}` is highlighted though using traffic light colours indicating what percentage of all players are on each server, cannot be used in `list.header`|
+|`{{ PLAYERS }}`|The players on that server.|
