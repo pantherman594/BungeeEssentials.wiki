@@ -49,24 +49,25 @@ These commands are all customizable in the config, and are activated if the corr
 |Module|Command|Permission|
 |------|-------|----------|
 |[[Alert]]|`/alert <msg>`|`gssentials.admin.alert`|
+|[[Aliases]]|Varies|`gssentials.alias` (all aliases), `gssentials.alias.AliasName` (a specific alias)|
+|[[Announcement]]|None|`gssentials.announcement` (all announcements), `gssentials.announcement.AliasName` (a specific announcement)|
+|[[Chat]]|`/g [on|off|msg]`|`gssentials.chat`|
 |[Command Spy](Social-Spy)|`/commandspy [on|off]`|`gssentials.admin.spy.command`, `gssentials.admin.spy.exempt`|
+|[[Find]]|`/find <player>`|`gssentials.find`|
+|[[Friend]]|`/friend [list|add <player>|remove <player>]`|`gssentials.friend`|
 |[[Hide]]|`/hide [on|off]`|`gssentials.admin.hide`, `gssentials.admin.hide.bypass`|
+|[[Ignore]]|`/ignore <player>`|`gssentials.admin.ignore`|
+|[[Join]]|`/join <player>`|`gssentials.join`|
 |[[Join Announce]]|None|`gssentials.announce.join`, `gssentials.announce.quit`|
+|[List](Server-List)|`/glist`|`gssentials.list`, `gssentials.list.offline` (list offline servers), `gssentials.list.restricted` (list restricted servers)|
 |[[Lookup]]|`/lookup <beginning of name>`|`gssentials.admin.lookup`|
+|[Message](Messaging)|`/message <on|off|<player> <msg>>`, `/reply <msg>`|`gssentials.message`, `gssentials.message.color`|
 |[[Mute]]|`/mute <player>`|`gssentials.admin.mute`, `gssentials.admin.mute.exempt`, `gssentials.admin.notify`|
 |[[Send]]|`/send <player> <server>`|`gssentials.admin.send`|
 |[Send All](Send)|`/sendall [fromServer] <toServer>`|`gssentials.admin.sendall`|
 |[Spy](Social-Spy)|`/spy [on|off]`|`gssentials.admin.spy`, `gssentials.admin.spy.exempt`|
-|[[Staff Chat]]|`/staffchat [on|off|msg]`|`gssentials.admin.chat`|
-|[[Chat]]|`/g [on|off|msg]`|`gssentials.chat`|
-|[[Find]]|`/find <player>`|`gssentials.find`|
-|[[Friend]]|`/friend [list|add <player>|remove <player>]`|`gssentials.friend`|
-|[[Ignore]]|`/ignore <player>`|`gssentials.admin.ignore`|
-|[[Join]]|`/join <player>`|`gssentials.join`|
-|[List](Server-List)|`/glist`|`gssentials.list`, `gssentials.list.offline` (list offline servers), `gssentials.list.restricted` (list restricted servers)|
-|[Message](Messaging)|`/message <on|off|<player> <msg>>`, `/reply <msg>`|`gssentials.message`, `gssentials.message.color`|
 |[[Slap]]|`/slap <player>`|`gssentials.slap`|
-|[[Aliases]]|Varies|`gssentials.alias` (all aliases), `gssentials.alias.AliasName` (a specific alias)|
+|[[Staff Chat]]|`/staffchat [on|off|msg]`|`gssentials.admin.chat`|
 |[[Reload]] (reloads BungeeEssentials's config)|`/gssreload`|`gssentials.admin.reload`|
 |[Rules](Message-Filtering)|None|`gssentials.admin.notify`, `gssentials.admin.bypass-filter`|
 
