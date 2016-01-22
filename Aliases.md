@@ -10,10 +10,6 @@ Put in your own commands. There are two examples in the config. When players run
 |`{{ PLAYER }}`|The player who ran the command|
 
 ### Configuration
-
-
-
-### Configuration
 `announcement` is enabled by default in the `enabled` section of the config, but can be easily removed.
 
 |Key|Explanation|
