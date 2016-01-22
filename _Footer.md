@@ -1,1 +1,1 @@
-Project initially created by Fireflies, maintained by PantherMan594!
+Project initially created by Fireflies, maintained by PantherMan594! [Visit plugin page](https://www.spigotmc.org/resources/bungeeessentials.1488/)
