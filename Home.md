@@ -10,37 +10,37 @@ BungeeEssentials has many modules that can be enabled, disabled or tweaked to yo
 
 |Module|Description|
 |------|-----------|
-|Alert|Broadcast a message across all servers, to everyone!|
-|Auto redirect|Automatically redirect players who connected with an ip like `[NAME].your.server` to that server.|
-|Announcement|Automatic broadcasts across all servers.|
-|Command Spy|Watch all executed commands.|
-|Fast relog|Prevents players from quickly disconnecting and reconnecting.|
-|Hide|Hides staff from /glist, the server count (multiplayer menu), and tab completions.|
-|Join Announce|Global announcements on player join/quit.|
-|Lookup|Lookup a player's full name from the first few letters.|
-|Mute|Mute all of players' chat.|
-|Send|Send a player to a server|
-|Send All|Send all players (or all on a specific server) to another server.|
-|Spy|Watch all private messages from players.|
-|Staff Chat|Provides an easy place for your staff to communicate privately.|
-|Chat|Global chat.|
-|Find|Allows players to see what server another player is on.|
-|Ignore|Ignore players from global chat and messages.|
-|Join|Allows players to join the server another player is on.|
-|List|Provides a list of servers and the number of players in each.|
-|Message|Private message players (works across servers).|
-|Slap|Slap any player!|
-|Aliases|Create your own commands that run other command(s).|
+|[[Alert]]|Broadcast a message across all servers, to everyone!|
+|[[Auto redirect]]|Automatically redirect players who connected with an ip like `[NAME].your.server` to that server.|
+|[[Announcement]]|Automatic broadcasts across all servers.|
+|[Command Spy](Social-Spy)|Watch all executed commands.|
+|[[Fast relog]]|Prevents players from quickly disconnecting and reconnecting.|
+|[[Hide]]|Hides staff from /glist, the server count (multiplayer menu), and tab completions.|
+|[[Join Announce]]|Global announcements on player join/quit.|
+|[[Lookup]]|Lookup a player's full name from the first few letters.|
+|[[Mute]]|Mute all of players' chat.|
+|[[Send]]|Send a player to a server|
+|[Send All](Send)|Send all players (or all on a specific server) to another server.|
+|[Spy](Social-Spy)|Watch all private messages from players.|
+|[[Staff Chat]]|Provides an easy place for your staff to communicate privately.|
+|[[Chat]]|Global chat.|
+|[[Find]]|Allows players to see what server another player is on.|
+|[[Ignore]]|Ignore players from global chat and messages.|
+|[[Join]]|Allows players to join the server another player is on.|
+|[List](Server-List)|Provides a list of servers and the number of players in each.|
+|[Message](Messaging)|Private message players (works across servers).|
+|[[Slap]]|Slap any player!|
+|[[Aliases]]|Create your own commands that run other command(s).|
 |Beta Updates|Downloads **beta** (NOT FULLY TESTED) updates. (Yay if you enabled this! Help me wheedle out bugs!)|
 |Clean|Removes a player's recent messages (for spam and /r) and status of spy, command spy, and hide (for larger servers).|
-|Full Log|Logs chats, commands, joins/quits, and server changes to console.|
-|Log|Logs chats and broken (chat) rules to chat.log.|
-|Rules|Prevent swearing and advertising in messages with regex rules.|
-|Rules (Chat)|Same as above, but with all chat (except staff chat).|
-|Spam|Prevents players from spamming messages repeatedly.|
-|Spam (Chat)|Same as above, but with all chat (except staff chat).|
-|Spam (Command)|Prevents players from spamming commands repeatedly.|
-|Updater|Automatically downloads BungeeEssentials updates.|
+|[Full Log](Log)|Logs chats, commands, joins/quits, and server changes to console.|
+|[Log](Message-Filtering#logging)|Logs chats and broken (chat) rules to chat.log.|
+|[Rules](Message-Filtering)|Prevent swearing and advertising in messages with regex rules.|
+|[Rules](Message-Filtering) (Chat)|Same as above, but with all chat (except staff chat).|
+|[Spam](Message-Filtering)|Prevents players from spamming messages repeatedly.|
+|[Spam](Message-Filtering) (Chat)|Same as above, but with all chat (except staff chat).|
+|[Spam](Message-Filtering)|Prevents players from spamming commands repeatedly.|
+|[[Updater]]|Automatically downloads BungeeEssentials updates.|
 
 ### Commands and Permissions
 
@@ -48,27 +48,27 @@ These commands are all customizable in the config, and are activated if the corr
 
 |Module|Command|Permission|
 |------|-------|----------|
-|Alert|`/alert <msg>`|`gssentials.admin.alert`|
-|Command Spy|`/commandspy [on|off]`|`gssentials.admin.spy.command`, `gssentials.admin.spy.exempt`|
-|Hide|`/hide [on|off]`|`gssentials.admin.hide`|
-|Join Announce|None|`gssentials.announce.join`, `gssentials.announce.quit`|
-|Lookup|`/lookup <beginning of name>`|`gssentials.admin.lookup`|
-|Mute|`/bmute <player>`|`gssentials.admin.mute`, `gssentials.admin.mute.exempt`, `gssentials.admin.notify`|
-|Send|`/send <player> <server>`|`gssentials.admin.send`|
-|Send All|`/sendall [fromServer] <toServer>`|`gssentials.admin.sendall`|
-|Spy|`/spy [on|off]`|`gssentials.admin.spy`, `gssentials.admin.spy.exempt`|
-|Staff Chat|`/staffchat [on|off|msg]`|`gssentials.admin.chat`|
-|Chat|`/g [on|off|msg]`|`gssentials.chat`|
-|Find|`/find <player>`|`gssentials.find`|
-|Friend|`/friend [list|add <player>|remove <player>`|`gssentials.friend`|
-|Ignore|`/bignore <player>`|`gssentials.admin.ignore`|
-|Join|`/join <player>`|`gssentials.join`|
-|List|`/glist`|`gssentials.list`, `gssentials.list.offline` (list offline servers), `gssentials.list.restricted` (list restricted servers)|
-|Message|`/message <player> <msg>`, `/reply <msg>`|`gssentials.message`, `gssentials.message.color`|
-|Slap|`/slap <player>`|`gssentials.slap`|
-|Aliases|Varies|`gssentials.alias` (all aliases), `gssentials.alias.AliasName` (a specific alias)|
-|Reload (reloads BungeeEssentials's config)|`/gssreload`|`gssentials.admin.reload`|
-|Rules|None|`gssentials.admin.notify`, `gssentials.admin.bypass-filter`|
+|[[Alert]]|`/alert <msg>`|`gssentials.admin.alert`|
+|[Command Spy](Social-Spy)|`/commandspy [on|off]`|`gssentials.admin.spy.command`, `gssentials.admin.spy.exempt`|
+|[[Hide]]|`/hide [on|off]`|`gssentials.admin.hide`|
+|[[Join Announce]]|None|`gssentials.announce.join`, `gssentials.announce.quit`|
+|[[Lookup]]|`/lookup <beginning of name>`|`gssentials.admin.lookup`|
+|[[Mute]]|`/mute <player>`|`gssentials.admin.mute`, `gssentials.admin.mute.exempt`, `gssentials.admin.notify`|
+|[[Send]]|`/send <player> <server>`|`gssentials.admin.send`|
+|[Send All](Send)|`/sendall [fromServer] <toServer>`|`gssentials.admin.sendall`|
+|[Spy](Social-Spy)|`/spy [on|off]`|`gssentials.admin.spy`, `gssentials.admin.spy.exempt`|
+|[[Staff Chat]]|`/staffchat [on|off|msg]`|`gssentials.admin.chat`|
+|[[Chat]]|`/g [on|off|msg]`|`gssentials.chat`|
+|[[Find]]|`/find <player>`|`gssentials.find`|
+|[[Friend]]|`/friend [list|add <player>|remove <player>`|`gssentials.friend`|
+|[[Ignore]]|`/ignore <player>`|`gssentials.admin.ignore`|
+|[[Join]]|`/join <player>`|`gssentials.join`|
+|[List](Server-List)|`/glist`|`gssentials.list`, `gssentials.list.offline` (list offline servers), `gssentials.list.restricted` (list restricted servers)|
+|[Message](Messaging)|`/message <player> <msg>`, `/reply <msg>`|`gssentials.message`, `gssentials.message.color`|
+|[[Slap]]|`/slap <player>`|`gssentials.slap`|
+|[[Aliases]]|Varies|`gssentials.alias` (all aliases), `gssentials.alias.AliasName` (a specific alias)|
+|[[Reload]] (reloads BungeeEssentials's config)|`/gssreload`|`gssentials.admin.reload`|
+|[Rules](Message-Filtering)|None|`gssentials.admin.notify`, `gssentials.admin.bypass-filter`|
 
 ### Support
 
