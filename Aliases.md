@@ -9,8 +9,18 @@ Put in your own commands. There are two examples in the config. When players run
 |`{{ SERVER }}`|The server of the command sender|
 |`{{ PLAYER }}`|The player who ran the command|
 
-### Specifiers
-There are 2 special specifiers to change the command.
+### Configuration
+
+
+
+### Configuration
+`announcement` is enabled by default in the `enabled` section of the config, but can be easily removed.
+
+|Key|Explanation|
+|---|-----------|
+|`aliases.AliasName`|AliasName is the name of the alias and the command the players run. It is used to check for the `gssentials.alias.AliasName` permission. The commands to run are listed underneath.|
+
+There are 2 special specifiers (shown in 4 use cases) to change the command.
 
 |Specifier|Output|
 |---------|------|
