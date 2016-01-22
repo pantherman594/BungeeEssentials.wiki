@@ -60,7 +60,7 @@ These commands are all customizable in the config, and are activated if the corr
 |[[Staff Chat]]|`/staffchat [on|off|msg]`|`gssentials.admin.chat`|
 |[[Chat]]|`/g [on|off|msg]`|`gssentials.chat`|
 |[[Find]]|`/find <player>`|`gssentials.find`|
-|[[Friend]]|`/friend [list|add <player>|remove <player>`|`gssentials.friend`|
+|[[Friend]]|`/friend [list|add <player>|remove <player>]`|`gssentials.friend`|
 |[[Ignore]]|`/ignore <player>`|`gssentials.admin.ignore`|
 |[[Join]]|`/join <player>`|`gssentials.join`|
 |[List](Server-List)|`/glist`|`gssentials.list`, `gssentials.list.offline` (list offline servers), `gssentials.list.restricted` (list restricted servers)|
