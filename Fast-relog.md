@@ -1,0 +1,1 @@
+Introduced in v2.5.0, fast relog prevents players from quickly disconnecting and reconnecting to help against spam join bot attacks.
