@@ -56,7 +56,7 @@ These commands are all customizable in the config, and are activated if the corr
 |[[Find]]|`/find <player>`|`gssentials.find`|
 |[[Friend]]|`/friend [list|add <player>|remove <player>]`|`gssentials.friend`|
 |[[Hide]]|`/hide [on|off]`|`gssentials.admin.hide`, `gssentials.admin.hide.bypass`|
-|[[Ignore]]|`/ignore <player>`|`gssentials.admin.ignore`|
+|[[Ignore]]|`/ignore <player>`|`gssentials.ignore`|
 |[[Join]]|`/join <player>`|`gssentials.join`|
 |[[Join Announce]]|None|`gssentials.announce.join`, `gssentials.announce.quit`|
 |[List](Server-List)|`/glist`|`gssentials.list`, `gssentials.list.offline` (list offline servers), `gssentials.list.restricted` (list restricted servers)|
