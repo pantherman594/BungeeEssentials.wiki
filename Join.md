@@ -1,5 +1,5 @@
 Ever wanted to join your friend but don't know what server they're playing on?
-This command will certainly help, especially if [`/find <player>`](https://github.com/Albioncode/BungeeEssentials/wiki/Find) has been disabled. 
+This command will certainly help, especially if [`/find <player>`](https://github.com/PantherMan594/BungeeEssentials/wiki/Find) has been disabled. 
 
 ### Command
 `join` is the base command that gets registered, it is associated with the permission node `gssentials.join` and has no aliases.

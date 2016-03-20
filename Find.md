@@ -13,7 +13,7 @@ When you first install BungeeEssentials the command will be enabled, though if y
 |---|-------|
 |`format.find`|`&e{{ PLAYER }} &ais playing on &e{{ SERVER }}`|
 
-When adjusting the message format you may include any [global variables](https://github.com/Albioncode/BungeeEssentials/wiki/Global-Variables) as well as those listed below.
+When adjusting the message format you may include any [global variables](https://github.com/PantherMan594/BungeeEssentials/wiki/Global-Variables) as well as those listed below.
 
 |Variable|Replacement|
 |---------|-----------|

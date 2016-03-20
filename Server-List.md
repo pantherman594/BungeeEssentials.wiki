@@ -19,7 +19,7 @@ When you first install BungeeEssentials the command will be enabled, though if y
 |`list.header`|`&aServers:`|
 |`list.body`|`&a- {{ SERVER }} {{ DENSITY }}`|
 
-When adjusting the message format you may include any [global variables](https://github.com/Albioncode/BungeeEssentials/wiki/Global-Variables) as well as those listed below.
+When adjusting the message format you may include any [global variables](https://github.com/PantherMan594/BungeeEssentials/wiki/Global-Variables) as well as those listed below.
 
 |Variable|Replacement|
 |---------|-----------|

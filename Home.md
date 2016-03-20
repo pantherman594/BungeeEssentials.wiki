@@ -31,6 +31,7 @@ BungeeEssentials has many modules that can be enabled, disabled or tweaked to yo
 |[Message](Messaging)|Private message players (works across servers).|
 |[[Slap]]|Slap any player!|
 |[[Aliases]]|Create your own commands that run other command(s).|
+|[[Server]]|Override the default `/server` command to display the `/glist` if without arguments.|
 |Beta Updates|Downloads **beta** (NOT FULLY TESTED) updates. (Yay if you enabled this! Help me wheedle out bugs!)|
 |Clean|Removes a player's recent messages (for spam and /r) and status of spy, command spy, and hide (for larger servers).|
 |[Full Log](Log)|Logs chats, commands, joins/quits, and server changes to console.|

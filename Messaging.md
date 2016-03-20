@@ -1,6 +1,6 @@
 A lot of servers I've seen long for a messaging system that allows their players to communicate from completely different servers, the command even comes with tab completion so you don't have to remember `person235432<more numbers>` username.
 
-If you decide to use the messaging commands bundled in BungeeEssentials then please take a look at [this](https://github.com/Albioncode/BungeeEssentials/wiki/Social-Spy) page.
+If you decide to use the messaging commands bundled in BungeeEssentials then please take a look at [this](https://github.com/PantherMan594/BungeeEssentials/wiki/Social-Spy) page.
 
 ### Command
 `message` is the base command that gets registered, it is associated with the permission node `gssentials.message` and has 5 aliases. In order to message with color, the permission node `gssentials.message.color` is required.
@@ -22,7 +22,7 @@ When you first install BungeeEssentials the command will be enabled, though if y
 |---|-------|
 |`format.message`|`&a({{ SERVER }}) &7[{{ SENDER }} » {{ RECIPIENT }}] &f{{ MESSAGE }}`|
 
-When adjusting the message format you may include any [global variables](https://github.com/Albioncode/BungeeEssentials/wiki/Global-Variables) as well as those listed below.
+When adjusting the message format you may include any [global variables](https://github.com/PantherMan594/BungeeEssentials/wiki/Global-Variables) as well as those listed below.
 
 |Variable|Replacement|
 |---------|-----------|
