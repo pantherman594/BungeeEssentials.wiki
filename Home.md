@@ -54,24 +54,24 @@ These commands are all customizable in the config, and are activated if the corr
 |[[Aliases]]|Varies|`gssentials.alias` (all aliases), `gssentials.alias.AliasName` (a specific alias)|
 |[[Announcement]]|None|`gssentials.announcement` (all announcements), `gssentials.announcement.AliasName` (a specific announcement)|
 |[[Chat]]|`/g [on|off|msg]`|`gssentials.chat`|
-|[Command Spy](Social-Spy)|`/commandspy [on|off]`|`gssentials.admin.spy.command`, `gssentials.admin.spy.exempt`|
+|[Command Spy](Social-Spy)|`/commandspy [on|off]`|`gssentials.admin.spy` (message spy), `gssentials.admin.spy.command` (command spy), `gssentials.admin.spy.exempt` (can't be spied)|
 |[[Find]]|`/find <player>`|`gssentials.find`|
 |[[Friend]]|`/friend [list|add <player>|accept <player>|remove <player>|deny <player>]`|`gssentials.friend`|
-|[[Hide]]|`/hide [on|off]`|`gssentials.admin.hide`, `gssentials.admin.hide.bypass`|
+|[[Hide]]|`/hide [on|off]`|`gssentials.admin.hide`, `gssentials.admin.hide.bypass` (Can see hidden)|
 |[[Ignore]]|`/ignore <player>`|`gssentials.ignore`|
 |[[Join]]|`/join <player>`|`gssentials.join`|
 |[[Join Announce]]|None|`gssentials.announce.join`, `gssentials.announce.quit`|
 |[List](Server-List)|`/glist`|`gssentials.list`, `gssentials.list.offline` (list offline servers), `gssentials.list.restricted` (list restricted servers)|
 |[[Lookup]]|`/lookup <beginning of name>`|`gssentials.admin.lookup`|
 |[Message](Messaging)|`/message <on|off|toggle|<player> <msg>>`, `/reply <msg>`|`gssentials.message`, `gssentials.message.color`|
-|[[Mute]]|`/mute <player>`|`gssentials.admin.mute`, `gssentials.admin.mute.exempt`, `gssentials.admin.notify`|
+|[[Mute]]|`/mute <player>`|`gssentials.admin.mute`, `gssentials.admin.mute.exempt` (can't be muted), `gssentials.admin.notify` (will be notified on mute)|
 |[[Send]]|`/send <player> <server>`|`gssentials.admin.send`|
 |[Send All](Send)|`/sendall [fromServer] <toServer>`|`gssentials.admin.sendall`|
 |[Spy](Social-Spy)|`/spy [on|off]`|`gssentials.admin.spy`, `gssentials.admin.spy.exempt`|
 |[[Slap]]|`/slap <player>`|`gssentials.slap`|
 |[[Staff Chat]]|`/staffchat [on|off|msg]`|`gssentials.admin.chat`|
 |[[Reload]] (reloads BungeeEssentials's config)|`/gssreload`|`gssentials.admin.reload`|
-|[Rules](Message-Filtering)|None|`gssentials.admin.notify`, `gssentials.admin.bypass-filter`|
+|[Rules](Message-Filtering)|None|`gssentials.admin.notify` (will be notified on chat rule broken), `gssentials.admin.bypass-filter`|
 
 ### Support
 
