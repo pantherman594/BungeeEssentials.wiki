@@ -7,7 +7,7 @@ If you decide to use the messaging commands bundled in BungeeEssentials then ple
 
 The command `reply` is also registered with the single alias `r`, the command is associated with the same permission node as the messaging command. This applies to either the last person who messaged you (3 second delay) or the last person you messaged.
 
-Messaging can also be toggled on and off with `/message <on|off|toggle>`, if on would work as if a permanent `/reply` is enabled. The target won't change of other players message someone with messaging toggled on, the only way to change it is to either turn it off, get messaged, and turn it on again, or message someone else using the regular `/message <player> <msg>`.
+Messaging can also be toggled on and off with `/message <on|off|toggle>`. If it is off you won't receive messages from other players.
 
 ### Aliases
 - `msg`
@@ -24,7 +24,7 @@ When you first install BungeeEssentials the command will be enabled, though if y
 |---|-------|
 |`message.format.send`|`&7[me » {{ BREAK }}&7{{ RECIPIENT }}{{ HOVER: On the {{ SERVER }} server. }}{{ BREAK }}&7] &f{{ MESSAGE }}`|
 |`message.format.receive`|`&7[{{ BREAK }}&7{{ SENDER }}{{ HOVER: On the {{ SERVER }} server. }}{{ BREAK }}&7 » me] &f{{ MESSAGE }}`|
-|`message.enabled`|`&aMessaging to {{ PLAYER }} is now enabled!`|
+|`message.enabled`|`&aMessaging isnow enabled!`|
 |`message.disabled`|`&cMessaging is now disabled!`|
 
 When adjusting the message format you may include any [global variables](https://github.com/PantherMan594/BungeeEssentials/wiki/Global-Variables) as well as those listed below.

@@ -125,7 +125,7 @@ aliases:
   vote:
   - 'CONSOLE: staffchat {{ PLAYER }} wants to vote!'
   - 'TELL: Vote for the server at yourvote.site!'
-configversion: 2.5.5
+configversion: 2.5.6
 ```
 
 ##### messages.yml
