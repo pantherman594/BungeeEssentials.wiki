@@ -19,15 +19,16 @@ When you first install BungeeEssentials the command will be enabled, though if y
 |`friend.new`|`&aYou are now friends with {{ NAME }}!`|
 |`friend.old`|`&aYou are already friends with {{ NAME }}!`|
 |`friend.remove`|`&cYou are no longer friends with {{ NAME }}.`|
+|`friend.removeerror`|`&cYou can't remove a friend you don't have!`|
 |`friend.oldrequests.header`|`&2Outgoing Friend Requests:`|
 |`friend.oldrequests.body`|`- {{ NAME }}`|
 |`friend.oldrequests.new`|`&a{{ NAME }} has received your friend request.`|
 |`friend.oldrequests.old`|`&cYou already requested to be friends with {{ NAME }}. Please wait for a response!`|
-|`friend.oldrequests.remove`|`&cThe friend request to {{ NAME }} was removed.`|
+|`friend.oldrequests.remove`|`&cThe friend request to {{ NAME }} was cancelled.`|
 |`friend.inrequests.header`|`&2Incoming Friend Requests:`|
-|`friend.inrequests.body`|`- {{ NAME }}`|
-|`friend.inrequests.new`|`&a{{ NAME }} would like to be your friend. /friend <add|remove> {{ NAME }} to accept or decline the request.`|
-|`friend.inrequests.remove`|`&cThe friend request from {{ NAME }} was removed.`|
+|`friend.inrequests.body`|`- {{ NAME }}{{ BREAK }}  &a[Y]{{ HOVER: Click to accept the request! }}{{ CLICK: /friend add {{ NAME }} }}{{ BREAK }} {{ BREAK }}&c[N]{{ HOVER: Click to deny the request. }}{{ CLICK: /friend remove {{ NAME }} }}`|
+|`friend.inrequests.new`|`&a{{ NAME }} would like to be your friend! Click one:{{ BREAK }}\n&a[Yes!]{{ HOVER: Click to accept the request! }}{{ CLICK: /friend add {{ NAME }} }}{{ BREAK }}     {{ BREAK }}&c[No]{{ HOVER: Click to deny the request. }}{{ CLICK: /friend remove {{ NAME }} }}`|
+|`friend.inrequests.remove`|`&cThe friend request from {{ NAME }} was cancelled.`|
 
 When adjusting the message format you may include any [[global variables]] as well as those listed below.
 

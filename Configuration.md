@@ -125,7 +125,7 @@ aliases:
   vote:
   - 'CONSOLE: staffchat {{ PLAYER }} wants to vote!'
   - 'TELL: Vote for the server at yourvote.site!'
-configversion: 2.5.4
+configversion: 2.5.5
 ```
 
 ##### messages.yml
@@ -139,7 +139,11 @@ format:
   find: '&e{{ PLAYER }} &ais playing on &e{{ SERVER }}'
   send: '&aSending &e{{ PLAYER }} &ato server &e{{ SERVER }}'
 message:
-  format: '&a({{ SERVER }}) &7[{{ SENDER }} ?? {{ RECIPIENT }}] &f{{ MESSAGE }}'
+  format:
+    send: '&7[me » {{ BREAK }}&7{{ RECIPIENT }}{{ HOVER: On the {{ SERVER }} server.
+      }}{{ BREAK }}&7] &f{{ MESSAGE }}'
+    receive: '&7[{{ BREAK }}&7{{ SENDER }}{{ HOVER: On the {{ SERVER }} server. }}{{
+      BREAK }}&7 » me] &f{{ MESSAGE }}'
   enabled: '&aMessaging is now enabled!'
   disabled: '&cMessaging is now disabled!'
 warnings:
@@ -219,23 +223,23 @@ rulenotify:
   replace: '&7{{ PLAYER }} swore but was replaced!'
   command: '&7{{ PLAYER }} swore, triggering a command!'
 staffchat:
-  message: '&c{{ SERVER }} - {{ SENDER }} ?? &7{{ MESSAGE }}'
+  message: '&c{{ SERVER }} - {{ SENDER }} » &7{{ MESSAGE }}'
   enabled: '&aYou are now chatting in staff chat!'
   disabled: '&cYou are no longer chatting in staff chat!'
 chat:
-  message: '&e{{ SERVER }} - {{ SENDER }} ?? &7{{ MESSAGE }}'
+  message: '&e{{ SERVER }} - {{ SENDER }} » &7{{ MESSAGE }}'
   enabled: '&aYou are now chatting in global chat!'
   disabled: '&cYou are no longer chatting in global chat!'
 list:
   header: |-
     &aYou are on {{ CURRENT }}
     &aServers:
-  body: '&a- {{ SERVER }} (({{ DENSITY }})&a)'
+  body: '&a- {{ SERVER }} ({{ DENSITY }}&a)'
 lookup:
   header: '&6Found {{ SIZE }} player(s):'
   body: '&f - {{ PLAYER }}'
 spy:
-  message: '&7[{{ SENDER }} ?? {{ RECIPIENT }}] &7{{ MESSAGE }}'
+  message: '&7[{{ SENDER }} » {{ RECIPIENT }}] &7{{ MESSAGE }}'
   enabled: '&aSpy has been enabled'
   disabled: '&cSpy has been disabled'
 commandspy:
@@ -249,22 +253,23 @@ friend:
   new: '&aYou are now friends with {{ NAME }}!'
   old: '&aYou are already friends with {{ NAME }}!'
   remove: '&cYou are no longer friends with {{ NAME }}.'
+  removeerror: '&cYou can''t remove a friend you don''t have!'
   outrequests:
     header: '&2Outgoing Friend Requests:'
     body: '- {{ NAME }}'
     new: '&a{{ NAME }} has received your friend request.'
     old: '&cYou already requested to be friends with {{ NAME }}. Please wait for a
       response!'
-    remove: '&cThe friend request to {{ NAME }} was removed.'
+    remove: '&cThe friend request to {{ NAME }} was cancelled.'
   inrequests:
     header: '&2Incoming Friend Requests:'
-    body: '- {{ NAME }}{{ HOVER: Click to accept friend request! }}{{ CLICK: /friend
-      add {{ NAME }} }}'
-    new: '&a{{ NAME }} would like to be your friend. /friend <add|remove> {{ NAME
-      }} to accept or decline the request.{{ HOVER: Click to accept friend request!
-      }}{{ CLICK: /friend add {{ NAME }} }}'
-    remove: '&cThe friend request from {{ NAME }} was removed.'
-    removeerror: '&cYou can''t remove a friend you don''t have!'
+    body: '- {{ NAME }}{{ BREAK }}  &a[Y]{{ HOVER: Click to accept the request! }}{{
+      CLICK: /friend add {{ NAME }} }}{{ BREAK }} {{ BREAK }}&c[N]{{ HOVER: Click
+      to deny the request. }}{{ CLICK: /friend remove {{ NAME }} }}'
+    new: |-
+      &a{{ NAME }} would like to be your friend! Click one:{{ BREAK }}
+      &a[Yes!]{{ HOVER: Click to accept the request! }}{{ CLICK: /friend add {{ NAME }} }}{{ BREAK }}     {{ BREAK }}&c[No]{{ HOVER: Click to deny the request. }}{{ CLICK: /friend remove {{ NAME }} }}
+    remove: '&cThe friend request from {{ NAME }} was cancelled.'
 hide:
   enabled: '&aYou are now hidden from all players!'
   disabled: '&cYou are now visible to all players!'

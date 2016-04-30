@@ -46,6 +46,7 @@ BungeeEssentials has many modules that can be enabled, disabled or tweaked to yo
 ### Commands and Permissions
 
 These commands are all customizable in the config, and are activated if the corresponding module is enabled:
+< > = required argument, [ ] = optional argument
 
 |Module|Command|Permission|
 |------|-------|----------|
@@ -55,14 +56,14 @@ These commands are all customizable in the config, and are activated if the corr
 |[[Chat]]|`/g [on|off|msg]`|`gssentials.chat`|
 |[Command Spy](Social-Spy)|`/commandspy [on|off]`|`gssentials.admin.spy.command`, `gssentials.admin.spy.exempt`|
 |[[Find]]|`/find <player>`|`gssentials.find`|
-|[[Friend]]|`/friend [list|add <player>|remove <player>]`|`gssentials.friend`|
+|[[Friend]]|`/friend [list|add <player>|accept <player>|remove <player>|deny <player>]`|`gssentials.friend`|
 |[[Hide]]|`/hide [on|off]`|`gssentials.admin.hide`, `gssentials.admin.hide.bypass`|
 |[[Ignore]]|`/ignore <player>`|`gssentials.ignore`|
 |[[Join]]|`/join <player>`|`gssentials.join`|
 |[[Join Announce]]|None|`gssentials.announce.join`, `gssentials.announce.quit`|
 |[List](Server-List)|`/glist`|`gssentials.list`, `gssentials.list.offline` (list offline servers), `gssentials.list.restricted` (list restricted servers)|
 |[[Lookup]]|`/lookup <beginning of name>`|`gssentials.admin.lookup`|
-|[Message](Messaging)|`/message <on|off|<player> <msg>>`, `/reply <msg>`|`gssentials.message`, `gssentials.message.color`|
+|[Message](Messaging)|`/message <on|off|toggle|<player> <msg>>`, `/reply <msg>`|`gssentials.message`, `gssentials.message.color`|
 |[[Mute]]|`/mute <player>`|`gssentials.admin.mute`, `gssentials.admin.mute.exempt`, `gssentials.admin.notify`|
 |[[Send]]|`/send <player> <server>`|`gssentials.admin.send`|
 |[Send All](Send)|`/sendall [fromServer] <toServer>`|`gssentials.admin.sendall`|

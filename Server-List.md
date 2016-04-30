@@ -17,7 +17,7 @@ When you first install BungeeEssentials the command will be enabled, though if y
 |Key|Default|
 |---|-------|
 |`list.header`|`&aServers:`|
-|`list.body`|`&a- {{ SERVER }} {{ DENSITY }}`|
+|`list.body`|`&a- {{ SERVER }} ({{ DENSITY }}&a)`|
 
 When adjusting the message format you may include any [global variables](https://github.com/PantherMan594/BungeeEssentials/wiki/Global-Variables) as well as those listed below.
 
