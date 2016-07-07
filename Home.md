@@ -52,19 +52,19 @@ These commands are all customizable in the config, and are activated if the corr
 |------|-------|----------|
 |[[Alert]]|`/alert <msg>`|`gssentials.admin.alert`|
 |[[Aliases]]|Varies|`gssentials.alias` (all aliases), `gssentials.alias.AliasName` (a specific alias)|
-|[[Announcement]]|None|`gssentials.announcement` (all announcements), `gssentials.announcement.AliasName` (a specific announcement)|
+|[[Announcement]]|None|`gssentials.announcement` (all announcements), `gssentials.announcement.AnnouncementName` (a specific announcement)|
 |[[Chat]]|`/g [on|off|msg]`|`gssentials.chat`|
 |[Command Spy](Social-Spy)|`/commandspy [on|off]`|`gssentials.admin.spy` (message spy), `gssentials.admin.spy.command` (command spy), `gssentials.admin.spy.exempt` (can't be spied)|
 |[[Find]]|`/find <player>`|`gssentials.find`|
 |[[Friend]]|`/friend [list|add <player>|accept <player>|remove <player>|deny <player>]`|`gssentials.friend`|
 |[[Hide]]|`/hide [on|off]`|`gssentials.admin.hide`, `gssentials.admin.hide.bypass` (Can see hidden)|
-|[[Ignore]]|`/ignore <player>`|`gssentials.ignore`|
+|[[Ignore]]|`/bignore <player>`|`gssentials.ignore`|
 |[[Join]]|`/join <player>`|`gssentials.join`|
 |[[Join Announce]]|None|`gssentials.announce.join`, `gssentials.announce.quit`|
 |[List](Server-List)|`/glist`|`gssentials.list`, `gssentials.list.offline` (list offline servers), `gssentials.list.restricted` (list restricted servers)|
 |[[Lookup]]|`/lookup <beginning of name>`|`gssentials.admin.lookup`|
 |[Message](Messaging)|`/message <on|off|toggle|<player> <msg>>`, `/reply <msg>`|`gssentials.message`, `gssentials.message.color`|
-|[[Mute]]|`/mute <player>`|`gssentials.admin.mute`, `gssentials.admin.mute.exempt` (can't be muted), `gssentials.admin.notify` (will be notified on mute)|
+|[[Mute]]|`/bmute <player>`|`gssentials.admin.mute`, `gssentials.admin.mute.exempt` (can't be muted), `gssentials.admin.notify` (will be notified on mute)|
 |[[Send]]|`/send <player> <server>`|`gssentials.admin.send`|
 |[Send All](Send)|`/sendall [fromServer] <toServer>`|`gssentials.admin.sendall`|
 |[Spy](Social-Spy)|`/spy [on|off]`|`gssentials.admin.spy`, `gssentials.admin.spy.exempt`|
