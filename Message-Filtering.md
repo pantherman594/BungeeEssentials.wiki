@@ -23,21 +23,28 @@ By default BungeeEssentials includes several expressions, though these are mainl
 
 ```yaml
 rules:
-  - pattern: '\bfuck\b'
-    handle: CURSING
-  - pattern: '^(https?:\/\/)?([\da-z\.-]+)\.([a-z\.]{2,6})([\/\w \.-]*)*\/?$'
-    handle: ADVERTISEMENT
-  - pattern: '(?:(?:2(?:[0-4][0-9]|5[0-5])|[0-1]?[0-9]?[0-9])\.){3}(?:(?:2([0-4][0-9]|5[0-5])|[0-1]?[0-9]?[0-9]))'
-    handle: ADVERTISEMENT
-  - pattern: 'asshole'
-    handle: REPLACE
-    replacement: '******'
-  - pattern: 'I hate (this|your) server'
-    handle: COMMAND
-    command: 'send {{ SENDER }} lobby'
+- pattern: \bfuck\b
+  handle: CURSING
+- pattern: \b(([\w\d]{2,})\s*.(\.|d.t).{0,5})+(net|com|xyz|me|org|site|pw|top|io|co|biz|eu|uk)\b
+  handle: ADVERTISEMENT
+- pattern: \b(([\w\d]{2,})\s*.(\.|dot).{0,5})+(net|com|xyz|me|org|site|pw|top|io|co|biz|eu|uk)
+  handle: ADVERTISEMENT
+- pattern: \b.+((\.|dot).+)*(\.|dot)[^\s]*[a-zA-Z]{2,5}
+  handle: ADVERTISEMENT
+- pattern: (\d{1,4}\.){3}\d{1,4}
+  handle: ADVERTISEMENT
+- pattern: asshole
+  handle: REPLACE
+  replacement: '******'
+- pattern: I hate (this|your) server
+  handle: REPLACE
+  replacement: I love this server
+- pattern: I hate (this|your) server
+  handle: COMMAND
+  command: send {{ SENDER }} lobby
 ```
 
-For those of you who do not understand regular expressions, the middle two rules block hyperlinks and attempts to also block IPv4 addresses.
+For those of you who do not understand regular expressions, rules 2-5 block hyperlinks and attempts to also block IPv4 addresses.
 
 #### Handlers
 There are 4 handlers available as of version 2.1.0, they are listed below:

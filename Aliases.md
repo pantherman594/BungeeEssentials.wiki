@@ -6,6 +6,7 @@ Put in your own commands. There are two examples in the config. When players run
 |Variable|Replacement|
 |--------|-----------|
 |`{0}`, `{1}`, ...|These are replaced with arguments the player uses when running the command.|
+|`{*}`|These are replaced with every argument the player uses when running the command.|
 |`{{ SERVER }}`|The server of the command sender|
 |`{{ PLAYER }}`|The player who ran the command|
 

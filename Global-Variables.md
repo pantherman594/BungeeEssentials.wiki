@@ -14,6 +14,7 @@ For example, `{{ VARIABLE }}` is a valid variable whereas `{{VARIABLE}}` will no
 |`{{ RAQUO }}`|»|
 |`{{ HOVER: text }}`|Displays given text when cursor hovers over message|
 |`{{ CLICK: /command }}`|Runs given command when message is clicked|
+|`{{ CLICK: SUG: /command }}`|Similar to above, but instead of running the command it is suggested|
 |`{{ BREAK }}`|Splits up the message, to enable use of multiple {{ HOVER }}s and {{ CLICK }}s|
 
 _Any special character macros are designed for users who have encoding problems, otherwise the original character should be used._

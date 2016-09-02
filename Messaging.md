@@ -23,7 +23,7 @@ When you first install BungeeEssentials the command will be enabled, though if y
 |Key|Default|
 |---|-------|
 |`message.format.send`|`&7[me » {{ BREAK }}&7{{ RECIPIENT }}{{ HOVER: On the {{ SERVER }} server. }}{{ BREAK }}&7] &f{{ MESSAGE }}`|
-|`message.format.receive`|`&7[{{ BREAK }}&7{{ SENDER }}{{ HOVER: On the {{ SERVER }} server. }}{{ BREAK }}&7 » me] &f{{ MESSAGE }}`|
+|`message.format.receive`|`&7[{{ BREAK }}&7{{ SENDER }}{{ HOVER: On the {{ SERVER }} server. }}{{ CLICK: SUG: /msg {{ SENDER }} }}{{ BREAK }}&7 » me] &f{{ MESSAGE }}{{ CLICK: SUG: /msg {{ SENDER }} }}`|
 |`message.enabled`|`&aMessaging isnow enabled!`|
 |`message.disabled`|`&cMessaging is now disabled!`|
 

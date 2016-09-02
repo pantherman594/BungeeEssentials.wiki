@@ -25,7 +25,6 @@ This page isn't really necessary though it documents all possible "modules" that
 |[[Slap]]|Slap any player!|
 |[[Aliases]]|Create your own commands that run other command(s).|
 |Beta Updates|Downloads **beta** (NOT FULLY TESTED) updates. (Yay if you enabled this! Help me wheedle out bugs!)|
-|Clean|Removes a player's recent messages (for spam and /r) and status of spy, command spy, and hide (for larger servers).|
 |[Full Log](Log)|Logs chats, commands, joins/quits, and server changes to console.|
 |[Log](Message-Filtering#logging)|Logs chats and broken (chat) rules to chat.log.|
 |[Rules](Message-Filtering)|Prevent swearing and advertising in messages with regex rules.|
