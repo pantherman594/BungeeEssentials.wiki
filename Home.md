@@ -2,7 +2,7 @@ BungeeEssentials Wiki
 ================
 
 Hello, welcome to [BungeeEssentials](http://www.spigotmc.org/resources/bungeeessentials.1488/) by PantherMan594!
-This project was originally created by Fireflies as a port of [The-Zip/LilyEssentials](https://github.com/The-Zip/LilyEssentials) for BungeeCord. Since then, it has gone far beyond just a port, thanks to the awesome suggestions made by the community! The latest version of this plugin is always available [here](http://ci.cubexmc.net/job/BungeeEssentials/).
+This project was originally created by csh as a port of [The-Zip/LilyEssentials](https://github.com/The-Zip/LilyEssentials) for BungeeCord. Since then, it has gone far beyond just a port, thanks to the awesome suggestions made by the community! The latest version of this plugin is always available [here](http://ci.cubexmc.net/job/BungeeEssentials/).
 
 ### Modules
 
@@ -78,7 +78,7 @@ These commands are all customizable in the config, and are activated if the corr
 
 ### Support
 
-If you like the project and it's helped you out, please consider donating [here for PantherMan594][donate] (current developer) or [here for Fireflies][donate2] (original author) to show your appreciation, or leave a rating on the resource page [here][resource]. I hope you enjoy using BungeeEssentials!
+If you like the project and it's helped you out, please consider donating [here for PantherMan594][donate] (current developer) or [here for csh][donate2] (original author) to show your appreciation, or leave a rating on the resource page [here][resource]. I hope you enjoy using BungeeEssentials!
 
 [donate]: https://www.paypal.me/PantherMan594
 [donate2]: https://www.paypal.com/cgi-bin/webscr?hosted_button_id=2GM2W8Z9VHN94&item_name=BungeeEssentials+%28from+github.com%29&cmd=_s-xclick
