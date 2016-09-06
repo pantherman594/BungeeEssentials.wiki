@@ -5,6 +5,7 @@ This feature allows players to message in private groups, just like Skype and ot
 - `/msggroup <group> <message>` Send a message to a message group
 - `/msggroup <create|join|leave> <group>` Create, join, or leave a message group
 - `/msggroup <invite|kick> <username> <group>` invite or kick a player to/from a group
+- `/msggroup rename <oldname> <newname>` rename a group
 Admin commands (all require the `gssentials.admin.gmessage.[name of command]` permission):
 - `/msggroup admin listgroups` List all the groups
 - `/msggroup admin <disband> <group>` Disband a group
@@ -21,6 +22,7 @@ When you first install BungeeEssentials the command will be enabled, though if y
 |`msggroup.create`|`&aMessage group &f{{ NAME }} &asuccessfuly created! Invite players with /msggroup invite <username> {{ NAME }}!{{ HOVER: Click to prepare command. }}{{ CLICK: SUG: /msggroup invite <username> {{ NAME }} }}`|
 |`msggroup.join`|`&aSuccessfully joined the &f{{ NAME }} &amessage group.`|
 |`msggroup.leave`|`&aSuccessfully left the &f{{ NAME }} &amessage group.`|
+|`msggroup.rename`|`&aMessage group &f{{ OLDNAME }} &arenamed to &f{{ NAME }}&a.`|
 |`msggroup.invite.send`|`&aSuccessfully invited &f{{ PLAYER }} &ato the &f{{ NAME }} &amessage group.`|
 |`msggroup.invite.receive`|`&aYou've been invited to join the &f{{ NAME }} &amessage group. Click to accept!{{ CLICK: /msggroup join {{ NAME }} }}`|
 |`msggroup.kick.send`|`&aSuccessfully kicked &f{{ PLAYER }} &afrom the &f{{ NAME }} &amessage group.`|
