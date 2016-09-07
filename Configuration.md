@@ -134,7 +134,7 @@ aliases:
   - 'TELL: Vote for the server at yourvote.site!'
   mga:
   - msggroup admin {*}
-configversion: 2.6.0
+configversion: 2.6.2
 ```
 
 ##### messages.yml
@@ -151,9 +151,8 @@ message:
   format:
     send: '&7[me » {{ BREAK }}&7{{ RECIPIENT }}{{ HOVER: On the {{ SERVER }} server.
       }}{{ BREAK }}&7] &f{{ MESSAGE }}'
-    receive: '&7[{{ BREAK }}&7{{ SENDER }}{{ HOVER: On the {{ SERVER }} server. }}{{
-      CLICK: SUG: /msg {{ SENDER }} }}{{ BREAK }}&7 » me] &f{{ MESSAGE }}{{ CLICK:
-      SUG: /msg {{ SENDER }} }}'
+    receive: '&7[{{ SENDER }} » me]{{ HOVER: On the {{ SERVER }} server. Click to
+      respond. }}{{ CLICK: SUG: /msg {{ SENDER }}  }} &f{{ MESSAGE }}'
   enabled: '&aMessaging is now enabled!'
   disabled: '&cMessaging is now disabled!'
 msggroup:
@@ -163,6 +162,7 @@ msggroup:
     CLICK: SUG: /msggroup invite <username> {{ NAME }} }}'
   join: '&aSuccessfully joined the &f{{ NAME }} &amessage group.'
   leave: '&aSuccessfully left the &f{{ NAME }} &amessage group.'
+  rename: '&aMessage group &f{{ OLDNAME }} &arenamed to &f{{ NAME }}&a.'
   invite:
     send: '&aSuccessfully invited &f{{ PLAYER }} &ato the &f{{ NAME }} &amessage group.'
     receive: '&aYou''ve been invited to join the &f{{ NAME }} &amessage group. Click
