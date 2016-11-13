@@ -134,7 +134,7 @@ aliases:
   - 'TELL: Vote for the server at yourvote.site!'
   mga:
   - msggroup admin {*}
-configversion: 2.6.2
+configversion: 2.6.3
 ```
 
 ##### messages.yml
