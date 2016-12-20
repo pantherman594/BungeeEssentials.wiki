@@ -3,7 +3,7 @@ A lot of servers I've seen long for a messaging system that allows their players
 If you decide to use the messaging commands bundled in BungeeEssentials then please take a look at [this](https://github.com/PantherMan594/BungeeEssentials/wiki/Social-Spy) page.
 
 ### Command
-`message` is the base command that gets registered, it is associated with the permission node `gssentials.message` and has 5 aliases. In order to message with color, the permission node `gssentials.message.color` is required.
+`message` is the base command that gets registered, it is associated with the permission node `gssentials.message` and has 5 aliases. In order to message with color, the permission node `gssentials.message.color` is required, as well as `gssentials.message.global` to message across servers, `gssentials.message.click` to use `{{ CLICK }}`, and `gssentials.message.hover` to use `{{ HOVER }}`.
 
 The command `reply` is also registered with the single alias `r`, the command is associated with the same permission node as the messaging command. This applies to either the last person who messaged you (3 second delay) or the last person you messaged.
 
