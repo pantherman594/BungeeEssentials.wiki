@@ -119,6 +119,15 @@ commands:
 capspam:
   enabled: true
   percent: 50 #Will make all lowercase if at least 50% of letters are capitalized.
+database:
+  format: sqlite #If you want to use MySQL, fill replace with "mysql" and uncomment and fill in the following:
+  # host: 127.0.0.1
+  # port: 3306
+  # username: user
+  # password: pass
+  # database: bungeecord
+  # prefix: BE_
+  # convert: true
 aliases:
   greet:
   - 'TELL: Joining {0}...'
@@ -134,7 +143,7 @@ aliases:
   - 'TELL: Vote for the server at yourvote.site!'
   mga:
   - msggroup admin {*}
-configversion: 2.6.3
+configversion: 2.6.4
 ```
 
 ##### messages.yml
