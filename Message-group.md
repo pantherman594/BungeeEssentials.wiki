@@ -6,6 +6,7 @@ This feature allows players to message in private groups, just like Skype and ot
 - `/msggroup <create|join|leave> <group>` Create, join, or leave a message group
 - `/msggroup <invite|kick> <username> <group>` invite or kick a player to/from a group
 - `/msggroup rename <oldname> <newname>` rename a group
+
 Admin commands (all require the `gssentials.admin.gmessage.[name of command]` permission, in addition to the base `gssentials.admin.gmessage` permission to use any admin command.):
 - `/msggroup admin listgroups` List all the groups
 - `/msggroup admin <disband> <group>` Disband a group
