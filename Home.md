@@ -55,7 +55,7 @@ These commands are all customizable in the config, and are activated if the corr
 |[[Alert]]|`/alert <msg>`|`gssentials.admin.alert`|
 |[[Aliases]]|Varies|`gssentials.alias` (all aliases), `gssentials.alias.AliasName` (a specific alias)|
 |[[Announcement]]|None|`gssentials.announcement` (all announcements), `gssentials.announcement.AnnouncementName` (a specific announcement)|
-|[[Chat]]|`/g [on|off|msg]`|`gssentials.chat`|
+|[[Chat]]|`/g [on/off/msg]`|`gssentials.chat`|
 |[Command Spy](Social-Spy)|`/commandspy [on|off]`|`gssentials.admin.spy` (message spy), `gssentials.admin.spy.command` (command spy), `gssentials.admin.spy.exempt` (can't be spied)|
 |[[Find]]|`/find <player>`|`gssentials.find`|
 |[[Friend]]|`/friend [list|add <player>|accept <player>|remove <player>|deny <player>]`|`gssentials.friend`|
