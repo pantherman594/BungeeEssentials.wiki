@@ -64,7 +64,7 @@ These commands are all customizable in the config, and are activated if the corr
 |[[Join]]|`/join <player>`|`gssentials.join`|
 |[[Join Announce]]|None|`gssentials.announce.join`, `gssentials.announce.quit`|
 |[List](Server-List)|`/glist`|`gssentials.list`, `gssentials.list.offline` (list offline servers), `gssentials.list.restricted` (list restricted servers)|
-|[[Lookup]]|`/lookup <part of name/ip> <-b`|`-m|-e|-a|-ip>, /lookup <full name>`|`gssentials.admin.lookup`, `gssentials.admin.lookup.info` (general info about player), `gssentials.admin.lookup.(ip|spy|hidden|all)` (some specific information that requires more permissions)|
+|[[Lookup]]|`/lookup <part of name/ip> <-b`|-m`|-e`|-a`|-ip>, /lookup <full name>`|`gssentials.admin.lookup`, `gssentials.admin.lookup.info` (general info about player), `gssentials.admin.lookup.(ip|spy|hidden|all)` (some specific information that requires more permissions)|
 |[Message](Messaging)|`/message <on/off/toggle|<player> <msg>>`, `/reply <msg>`|`gssentials.message`, `gssentials.message.color`, `gssentials.message.global`, `gssentials.message.hover`, `gssentials.message.click`|
 |[[Message group]]|Too many to list here :O|`gssentials.gmessage` (Use msg groups), `gssentials.gmessage.create` (create msg groups), `gssentials.admin.gmessage.(forcejoin|makeowner|kick|disband|all)` (msg group admin commands)|
 |[[Mute]]|`/bmute <player>`|`gssentials.admin.mute`, `gssentials.admin.mute.exempt` (can't be muted), `gssentials.admin.notify` (will be notified on mute)|
